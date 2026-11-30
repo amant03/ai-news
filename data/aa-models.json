@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-11-29T22:39:11.319Z",
+  "updatedAt": "2026-11-30T07:53:16.580Z",
   "source": "artificialanalysis.ai",
-  "total": 111,
+  "total": 112,
   "models": [
     {
       "slug": "claude-opus-5",
@@ -3457,6 +3457,31 @@
       "evals": {
         "omniscience": 54.766666666666666,
         "automationBench": 0.7933804374911678
+      }
+    },
+    {
+      "slug": "ernie-5-5-flash",
+      "name": "ERNIE 5.5 Flash Preview",
+      "shortName": "ERNIE 5.5 Flash Preview",
+      "provider": "Baidu",
+      "intelligenceIndex": 31.2872256906399,
+      "speed": null,
+      "costPerTask": 1.1432145028859018,
+      "verbosity": 140718271,
+      "latency": null,
+      "promptPrice": 0.28,
+      "completionPrice": 1.13,
+      "context": "1.0M",
+      "params": "280B",
+      "license": "Apache 2.0",
+      "released": "2026-11-23",
+      "family": "open-weights",
+      "isReasoning": true,
+      "inputModalities": "text",
+      "outputModalities": "text",
+      "evals": {
+        "omniscience": 5.8,
+        "automationBench": 0.7060590744594604
       }
     }
   ]
