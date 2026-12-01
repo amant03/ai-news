@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T15:48:53.393Z",
+  "updatedAt": "2026-12-01T23:29:31.611Z",
   "source": "artificialanalysis.ai",
   "total": 137,
   "models": [
@@ -3496,6 +3496,7 @@
       "latency": null,
       "promptPrice": null,
       "completionPrice": null,
+      "family": "closed",
       "isReasoning": false
     },
     {
@@ -3510,6 +3511,7 @@
       "latency": null,
       "promptPrice": null,
       "completionPrice": null,
+      "family": "closed",
       "isReasoning": false
     },
     {
@@ -3524,6 +3526,7 @@
       "latency": null,
       "promptPrice": null,
       "completionPrice": null,
+      "family": "closed",
       "isReasoning": false
     },
     {
@@ -3538,6 +3541,7 @@
       "latency": null,
       "promptPrice": null,
       "completionPrice": null,
+      "family": "closed",
       "isReasoning": false
     },
     {
@@ -3552,6 +3556,7 @@
       "latency": null,
       "promptPrice": null,
       "completionPrice": null,
+      "family": "closed",
       "isReasoning": false
     },
     {
@@ -3566,6 +3571,7 @@
       "latency": null,
       "promptPrice": null,
       "completionPrice": null,
+      "family": "closed",
       "isReasoning": false
     },
     {
@@ -3580,6 +3586,7 @@
       "latency": null,
       "promptPrice": null,
       "completionPrice": null,
+      "family": "closed",
       "isReasoning": false
     },
     {
@@ -3594,6 +3601,7 @@
       "latency": null,
       "promptPrice": null,
       "completionPrice": null,
+      "family": "closed",
       "isReasoning": false
     },
     {
@@ -3608,6 +3616,7 @@
       "latency": null,
       "promptPrice": null,
       "completionPrice": null,
+      "family": "closed",
       "isReasoning": false
     },
     {
@@ -3622,6 +3631,7 @@
       "latency": null,
       "promptPrice": null,
       "completionPrice": null,
+      "family": "closed",
       "isReasoning": false
     },
     {
@@ -3636,6 +3646,7 @@
       "latency": null,
       "promptPrice": null,
       "completionPrice": null,
+      "family": "closed",
       "isReasoning": false
     },
     {
@@ -3650,6 +3661,7 @@
       "latency": null,
       "promptPrice": null,
       "completionPrice": null,
+      "family": "closed",
       "isReasoning": false
     },
     {
@@ -3664,6 +3676,7 @@
       "latency": null,
       "promptPrice": null,
       "completionPrice": null,
+      "family": "closed",
       "isReasoning": false
     },
     {
@@ -3678,6 +3691,7 @@
       "latency": null,
       "promptPrice": null,
       "completionPrice": null,
+      "family": "closed",
       "isReasoning": false
     },
     {
@@ -3692,6 +3706,7 @@
       "latency": null,
       "promptPrice": null,
       "completionPrice": null,
+      "family": "closed",
       "isReasoning": false
     },
     {
@@ -3706,6 +3721,7 @@
       "latency": null,
       "promptPrice": null,
       "completionPrice": null,
+      "family": "closed",
       "isReasoning": false
     },
     {
@@ -3720,6 +3736,7 @@
       "latency": null,
       "promptPrice": null,
       "completionPrice": null,
+      "family": "closed",
       "isReasoning": false
     },
     {
@@ -3734,6 +3751,7 @@
       "latency": null,
       "promptPrice": null,
       "completionPrice": null,
+      "family": "closed",
       "isReasoning": false
     },
     {
@@ -3748,6 +3766,7 @@
       "latency": null,
       "promptPrice": null,
       "completionPrice": null,
+      "family": "closed",
       "isReasoning": false
     },
     {
@@ -3762,6 +3781,7 @@
       "latency": null,
       "promptPrice": null,
       "completionPrice": null,
+      "family": "closed",
       "isReasoning": false
     },
     {
@@ -3776,6 +3796,7 @@
       "latency": null,
       "promptPrice": null,
       "completionPrice": null,
+      "family": "closed",
       "isReasoning": false
     },
     {
@@ -3790,6 +3811,7 @@
       "latency": null,
       "promptPrice": null,
       "completionPrice": null,
+      "family": "closed",
       "isReasoning": false
     },
     {
@@ -3804,6 +3826,7 @@
       "latency": null,
       "promptPrice": null,
       "completionPrice": null,
+      "family": "closed",
       "isReasoning": false
     },
     {
@@ -3818,6 +3841,7 @@
       "latency": null,
       "promptPrice": null,
       "completionPrice": null,
+      "family": "closed",
       "isReasoning": false
     },
     {
@@ -3832,6 +3856,7 @@
       "latency": null,
       "promptPrice": null,
       "completionPrice": null,
+      "family": "closed",
       "isReasoning": false
     }
   ]
