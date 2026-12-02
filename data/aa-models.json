@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-01T23:29:31.611Z",
+  "updatedAt": "2026-12-02T13:47:05.156Z",
   "source": "artificialanalysis.ai",
-  "total": 137,
+  "total": 138,
   "models": [
     {
       "slug": "claude-opus-5",
@@ -530,7 +530,7 @@
       "license": "GLM-5.3 License",
       "released": "2026-08-18",
       "family": "open-weights",
-      "isReasoning": true,
+      "isReasoning": false,
       "inputModalities": "text",
       "outputModalities": "text",
       "evals": {
@@ -2879,7 +2879,7 @@
       "provider": "NVIDIA",
       "intelligenceIndex": 13.6203422723141,
       "speed": 430.335934081037,
-      "costPerTask": 0.5453026587435563,
+      "costPerTask": 0.5088223979807842,
       "verbosity": 119398188,
       "latency": 0.715386392000028,
       "promptPrice": 0.15,
@@ -3497,7 +3497,8 @@
       "promptPrice": null,
       "completionPrice": null,
       "family": "closed",
-      "isReasoning": false
+      "isReasoning": false,
+      "evals": {}
     },
     {
       "slug": "gpt-oss-20b-low",
@@ -3512,7 +3513,8 @@
       "promptPrice": null,
       "completionPrice": null,
       "family": "closed",
-      "isReasoning": false
+      "isReasoning": false,
+      "evals": {}
     },
     {
       "slug": "qwen3-5-27b",
@@ -3527,7 +3529,8 @@
       "promptPrice": null,
       "completionPrice": null,
       "family": "closed",
-      "isReasoning": false
+      "isReasoning": false,
+      "evals": {}
     },
     {
       "slug": "nemotron-3-5-lightning",
@@ -3542,7 +3545,8 @@
       "promptPrice": null,
       "completionPrice": null,
       "family": "closed",
-      "isReasoning": false
+      "isReasoning": false,
+      "evals": {}
     },
     {
       "slug": "qwen3-8-27b-non-reasoning",
@@ -3557,7 +3561,8 @@
       "promptPrice": null,
       "completionPrice": null,
       "family": "closed",
-      "isReasoning": false
+      "isReasoning": false,
+      "evals": {}
     },
     {
       "slug": "gpt-oss-20b",
@@ -3572,7 +3577,8 @@
       "promptPrice": null,
       "completionPrice": null,
       "family": "closed",
-      "isReasoning": false
+      "isReasoning": false,
+      "evals": {}
     },
     {
       "slug": "gpt-4-1",
@@ -3587,7 +3593,8 @@
       "promptPrice": null,
       "completionPrice": null,
       "family": "closed",
-      "isReasoning": false
+      "isReasoning": false,
+      "evals": {}
     },
     {
       "slug": "qwen3-5-35b-a3b",
@@ -3602,7 +3609,8 @@
       "promptPrice": null,
       "completionPrice": null,
       "family": "closed",
-      "isReasoning": false
+      "isReasoning": false,
+      "evals": {}
     },
     {
       "slug": "qwen3-5-4b",
@@ -3617,7 +3625,8 @@
       "promptPrice": null,
       "completionPrice": null,
       "family": "closed",
-      "isReasoning": false
+      "isReasoning": false,
+      "evals": {}
     },
     {
       "slug": "gemma-4-26b-a4b",
@@ -3632,7 +3641,8 @@
       "promptPrice": null,
       "completionPrice": null,
       "family": "closed",
-      "isReasoning": false
+      "isReasoning": false,
+      "evals": {}
     },
     {
       "slug": "qwen3-6-35b-a3b",
@@ -3647,7 +3657,8 @@
       "promptPrice": null,
       "completionPrice": null,
       "family": "closed",
-      "isReasoning": false
+      "isReasoning": false,
+      "evals": {}
     },
     {
       "slug": "gpt-4o-2024-08-06",
@@ -3662,7 +3673,8 @@
       "promptPrice": null,
       "completionPrice": null,
       "family": "closed",
-      "isReasoning": false
+      "isReasoning": false,
+      "evals": {}
     },
     {
       "slug": "qwen3-6-27b",
@@ -3677,7 +3689,8 @@
       "promptPrice": null,
       "completionPrice": null,
       "family": "closed",
-      "isReasoning": false
+      "isReasoning": false,
+      "evals": {}
     },
     {
       "slug": "claude-opus-4-8",
@@ -3692,7 +3705,8 @@
       "promptPrice": null,
       "completionPrice": null,
       "family": "closed",
-      "isReasoning": false
+      "isReasoning": false,
+      "evals": {}
     },
     {
       "slug": "qwen3-8-flash-next",
@@ -3707,7 +3721,8 @@
       "promptPrice": null,
       "completionPrice": null,
       "family": "closed",
-      "isReasoning": false
+      "isReasoning": false,
+      "evals": {}
     },
     {
       "slug": "nvidia-nemotron-3-nano-4b",
@@ -3722,7 +3737,8 @@
       "promptPrice": null,
       "completionPrice": null,
       "family": "closed",
-      "isReasoning": false
+      "isReasoning": false,
+      "evals": {}
     },
     {
       "slug": "deepseek-r1",
@@ -3737,7 +3753,8 @@
       "promptPrice": null,
       "completionPrice": null,
       "family": "closed",
-      "isReasoning": false
+      "isReasoning": false,
+      "evals": {}
     },
     {
       "slug": "gemma-4-e2b",
@@ -3752,7 +3769,8 @@
       "promptPrice": null,
       "completionPrice": null,
       "family": "closed",
-      "isReasoning": false
+      "isReasoning": false,
+      "evals": {}
     },
     {
       "slug": "gpt-oss-120b-low",
@@ -3767,7 +3785,8 @@
       "promptPrice": null,
       "completionPrice": null,
       "family": "closed",
-      "isReasoning": false
+      "isReasoning": false,
+      "evals": {}
     },
     {
       "slug": "gemma-4-31b",
@@ -3782,7 +3801,8 @@
       "promptPrice": null,
       "completionPrice": null,
       "family": "closed",
-      "isReasoning": false
+      "isReasoning": false,
+      "evals": {}
     },
     {
       "slug": "deepseek-v3-2-reasoning",
@@ -3797,7 +3817,8 @@
       "promptPrice": null,
       "completionPrice": null,
       "family": "closed",
-      "isReasoning": false
+      "isReasoning": false,
+      "evals": {}
     },
     {
       "slug": "gemma-4-e4b",
@@ -3812,7 +3833,8 @@
       "promptPrice": null,
       "completionPrice": null,
       "family": "closed",
-      "isReasoning": false
+      "isReasoning": false,
+      "evals": {}
     },
     {
       "slug": "inkling-2-mini",
@@ -3827,7 +3849,8 @@
       "promptPrice": null,
       "completionPrice": null,
       "family": "closed",
-      "isReasoning": false
+      "isReasoning": false,
+      "evals": {}
     },
     {
       "slug": "ling-3-2-air",
@@ -3842,7 +3865,8 @@
       "promptPrice": null,
       "completionPrice": null,
       "family": "closed",
-      "isReasoning": false
+      "isReasoning": false,
+      "evals": {}
     },
     {
       "slug": "gemma-4-12b",
@@ -3857,7 +3881,33 @@
       "promptPrice": null,
       "completionPrice": null,
       "family": "closed",
-      "isReasoning": false
+      "isReasoning": false,
+      "evals": {}
+    },
+    {
+      "slug": "amazon-ergo",
+      "name": "Amazon Ergo",
+      "shortName": "Amazon Ergo",
+      "provider": "Amazon",
+      "intelligenceIndex": 38.0205690673569,
+      "speed": null,
+      "costPerTask": 1.674554817086041,
+      "verbosity": 171488833,
+      "latency": null,
+      "promptPrice": 1,
+      "completionPrice": 3,
+      "context": "1M",
+      "params": "1.1T",
+      "license": "Amazon Ergo Open Weight License",
+      "released": "2026-12-01",
+      "family": "open-weights",
+      "isReasoning": true,
+      "inputModalities": "text",
+      "outputModalities": "text",
+      "evals": {
+        "omniscience": 19.066666666666666,
+        "automationBench": 0.6904749317975004
+      }
     }
   ]
 }
