@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-01T23:28:41.515Z",
+  "updatedAt": "2026-12-03T04:37:10.701Z",
   "source": "Artificial Analysis Speech to Text",
   "url": "https://artificialanalysis.ai/speech-to-text",
-  "total": 64,
+  "total": 70,
   "models": [
     {
       "rank": 1,
       "name": "Alibaba Cloud",
       "provider": "Alibaba Cloud",
       "wer": 13.52,
-      "speedFactor": 88.3,
+      "speedFactor": 88.6,
       "price": 0,
       "openWeights": false
     },
@@ -18,7 +18,7 @@
       "name": "Amazon Bedrock",
       "provider": "Amazon Bedrock",
       "wer": 4.86,
-      "speedFactor": 23.8,
+      "speedFactor": 23.7,
       "price": 0
     },
     {
@@ -26,7 +26,7 @@
       "name": "Amazon Bedrock",
       "provider": "Amazon Bedrock",
       "wer": 4.12,
-      "speedFactor": 35.7,
+      "speedFactor": 35.8,
       "price": 0
     },
     {
@@ -42,7 +42,7 @@
       "name": "AssemblyAI",
       "provider": "AssemblyAI",
       "wer": 2.99,
-      "speedFactor": 105.4,
+      "speedFactor": 100.4,
       "price": 0
     },
     {
@@ -58,7 +58,7 @@
       "name": "AssemblyAI",
       "provider": "AssemblyAI",
       "wer": 3.82,
-      "speedFactor": 106,
+      "speedFactor": 104.6,
       "price": 0
     },
     {
@@ -79,54 +79,62 @@
     },
     {
       "rank": 10,
-      "name": "Cohere",
-      "provider": "Cohere",
-      "wer": 4.57,
-      "speedFactor": 247.8,
+      "name": "Microsoft Azure",
+      "provider": "Microsoft Azure",
+      "wer": 2.65,
+      "speedFactor": 159.5,
       "price": 0
     },
     {
       "rank": 11,
-      "name": "Deepgram",
-      "provider": "Deepgram",
-      "wer": 5.18,
-      "speedFactor": 827.3,
+      "name": "Cohere",
+      "provider": "Cohere",
+      "wer": 4.57,
+      "speedFactor": 257.1,
       "price": 0
     },
     {
       "rank": 12,
-      "name": "Telnyx",
-      "provider": "Telnyx",
-      "wer": 4.82,
-      "speedFactor": 356,
+      "name": "Deepgram",
+      "provider": "Deepgram",
+      "wer": 5.18,
+      "speedFactor": 729.2,
       "price": 0
     },
     {
       "rank": 13,
       "name": "Telnyx",
       "provider": "Telnyx",
-      "wer": 5.09,
-      "speedFactor": 332.5,
+      "wer": 4.82,
+      "speedFactor": 351.1,
       "price": 0
     },
     {
       "rank": 14,
-      "name": "ElevenLabs",
-      "provider": "ElevenLabs",
-      "wer": 1.95,
-      "speedFactor": 57.5,
+      "name": "Telnyx",
+      "provider": "Telnyx",
+      "wer": 5.09,
+      "speedFactor": 330.1,
       "price": 0
     },
     {
       "rank": 15,
       "name": "ElevenLabs",
       "provider": "ElevenLabs",
-      "wer": 2.18,
-      "speedFactor": 99.2,
+      "wer": 1.95,
+      "speedFactor": 54.9,
       "price": 0
     },
     {
       "rank": 16,
+      "name": "ElevenLabs",
+      "provider": "ElevenLabs",
+      "wer": 2.18,
+      "speedFactor": 90.2,
+      "price": 0
+    },
+    {
+      "rank": 17,
       "name": "Gladia",
       "provider": "Gladia",
       "wer": 4.07,
@@ -134,23 +142,23 @@
       "price": 0
     },
     {
-      "rank": 17,
+      "rank": 18,
       "name": "Gladia",
       "provider": "Gladia",
       "wer": 3.23,
-      "speedFactor": 91.1,
-      "price": 0
-    },
-    {
-      "rank": 18,
-      "name": "Google",
-      "provider": "Google",
-      "wer": 4.32,
-      "speedFactor": 31.4,
+      "speedFactor": 92.3,
       "price": 0
     },
     {
       "rank": 19,
+      "name": "Google",
+      "provider": "Google",
+      "wer": 4.32,
+      "speedFactor": 31.3,
+      "price": 0
+    },
+    {
+      "rank": 20,
       "name": "Google",
       "provider": "Google",
       "wer": 31.21,
@@ -158,23 +166,23 @@
       "price": 0
     },
     {
-      "rank": 20,
-      "name": "Google",
-      "provider": "Google",
-      "wer": 2.6,
-      "speedFactor": 111.8,
-      "price": 0
-    },
-    {
       "rank": 21,
       "name": "Google",
       "provider": "Google",
-      "wer": 2.82,
-      "speedFactor": 8.9,
+      "wer": 2.6,
+      "speedFactor": 113.2,
       "price": 0
     },
     {
       "rank": 22,
+      "name": "Google",
+      "provider": "Google",
+      "wer": 2.82,
+      "speedFactor": 10,
+      "price": 0
+    },
+    {
+      "rank": 23,
       "name": "Google",
       "provider": "Google",
       "wer": 3.58,
@@ -182,47 +190,47 @@
       "price": 0
     },
     {
-      "rank": 23,
-      "name": "Google",
-      "provider": "Google",
-      "wer": 2.93,
-      "speedFactor": 20.3,
-      "price": 0
-    },
-    {
       "rank": 24,
       "name": "Google",
       "provider": "Google",
-      "wer": 5.17,
-      "speedFactor": 82.9,
+      "wer": 2.93,
+      "speedFactor": 19.6,
       "price": 0
     },
     {
       "rank": 25,
       "name": "Google",
       "provider": "Google",
-      "wer": 5.14,
-      "speedFactor": 66.7,
+      "wer": 5.17,
+      "speedFactor": 84.5,
       "price": 0
     },
     {
       "rank": 26,
       "name": "Google",
       "provider": "Google",
-      "wer": 2.86,
-      "speedFactor": 16.8,
+      "wer": 5.14,
+      "speedFactor": 69.4,
       "price": 0
     },
     {
       "rank": 27,
       "name": "Google",
       "provider": "Google",
-      "wer": 3.43,
-      "speedFactor": 98.2,
+      "wer": 2.86,
+      "speedFactor": 18.2,
       "price": 0
     },
     {
       "rank": 28,
+      "name": "Google",
+      "provider": "Google",
+      "wer": 3.43,
+      "speedFactor": 99.9,
+      "price": 0
+    },
+    {
+      "rank": 29,
       "name": "Gradium",
       "provider": "Gradium",
       "wer": 6.79,
@@ -230,7 +238,7 @@
       "price": 0
     },
     {
-      "rank": 29,
+      "rank": 30,
       "name": "SpaceXAI",
       "provider": "SpaceXAI",
       "wer": 2.29,
@@ -238,31 +246,31 @@
       "price": 0
     },
     {
-      "rank": 30,
+      "rank": 31,
       "name": "Inworld",
       "provider": "Inworld",
       "wer": 3.93,
-      "speedFactor": 144.8,
-      "price": 0
-    },
-    {
-      "rank": 31,
-      "name": "Mistral",
-      "provider": "Mistral",
-      "wer": 2.09,
-      "speedFactor": 70.2,
+      "speedFactor": 145.3,
       "price": 0
     },
     {
       "rank": 32,
       "name": "Mistral",
       "provider": "Mistral",
-      "wer": 2.22,
-      "speedFactor": 89.1,
+      "wer": 2.09,
+      "speedFactor": 68.7,
       "price": 0
     },
     {
       "rank": 33,
+      "name": "Mistral",
+      "provider": "Mistral",
+      "wer": 2.22,
+      "speedFactor": 86.9,
+      "price": 0
+    },
+    {
+      "rank": 34,
       "name": "Mistral",
       "provider": "Mistral",
       "wer": 3.59,
@@ -270,31 +278,39 @@
       "price": 0
     },
     {
-      "rank": 34,
+      "rank": 35,
       "name": "Mistral",
       "provider": "Mistral",
       "wer": 2.77,
-      "speedFactor": 61.9,
-      "price": 0
-    },
-    {
-      "rank": 35,
-      "name": "DeepInfra",
-      "provider": "DeepInfra",
-      "wer": 3.84,
-      "speedFactor": 52.4,
+      "speedFactor": 62.2,
       "price": 0
     },
     {
       "rank": 36,
-      "name": "Modulate",
-      "provider": "Modulate",
-      "wer": 4.23,
-      "speedFactor": 37.6,
+      "name": "DeepInfra",
+      "provider": "DeepInfra",
+      "wer": 3.45,
+      "speedFactor": 14.8,
       "price": 0
     },
     {
       "rank": 37,
+      "name": "DeepInfra",
+      "provider": "DeepInfra",
+      "wer": 3.84,
+      "speedFactor": 52.7,
+      "price": 0
+    },
+    {
+      "rank": 38,
+      "name": "Modulate",
+      "provider": "Modulate",
+      "wer": 4.23,
+      "speedFactor": 36.2,
+      "price": 0
+    },
+    {
+      "rank": 39,
       "name": "DeepInfra",
       "provider": "DeepInfra",
       "wer": 3.42,
@@ -302,15 +318,15 @@
       "price": 0
     },
     {
-      "rank": 38,
+      "rank": 40,
       "name": "Together AI",
       "provider": "Together AI",
       "wer": 4.55,
-      "speedFactor": 555.1,
+      "speedFactor": 588,
       "price": 0
     },
     {
-      "rank": 39,
+      "rank": 41,
       "name": "Replicate",
       "provider": "Replicate",
       "wer": 4.27,
@@ -318,15 +334,15 @@
       "price": 0
     },
     {
-      "rank": 40,
+      "rank": 42,
       "name": "NVIDIA",
       "provider": "NVIDIA",
       "wer": 6.43,
-      "speedFactor": 151.7,
+      "speedFactor": 151.9,
       "price": 0
     },
     {
-      "rank": 41,
+      "rank": 43,
       "name": "OpenAI",
       "provider": "OpenAI",
       "wer": 3.31,
@@ -334,47 +350,47 @@
       "price": 0
     },
     {
-      "rank": 42,
+      "rank": 44,
       "name": "OpenAI",
       "provider": "OpenAI",
       "wer": 3.96,
-      "speedFactor": 40.1,
-      "price": 0
-    },
-    {
-      "rank": 43,
-      "name": "OpenAI",
-      "provider": "OpenAI",
-      "wer": 4.47,
-      "speedFactor": 72.9,
-      "price": 0
-    },
-    {
-      "rank": 44,
-      "name": "Smallest.ai",
-      "provider": "Smallest.ai",
-      "wer": 3.41,
-      "speedFactor": 296.6,
+      "speedFactor": 40.3,
       "price": 0
     },
     {
       "rank": 45,
-      "name": "Reson8",
-      "provider": "Reson8",
-      "wer": 2.68,
-      "speedFactor": 307,
+      "name": "OpenAI",
+      "provider": "OpenAI",
+      "wer": 4.47,
+      "speedFactor": 73.5,
       "price": 0
     },
     {
       "rank": 46,
-      "name": "Reson8",
-      "provider": "Reson8",
-      "wer": 3.39,
-      "speedFactor": 358.9,
+      "name": "Smallest.ai",
+      "provider": "Smallest.ai",
+      "wer": 3.41,
+      "speedFactor": 298.7,
       "price": 0
     },
     {
       "rank": 47,
+      "name": "Reson8",
+      "provider": "Reson8",
+      "wer": 2.68,
+      "speedFactor": 307.3,
+      "price": 0
+    },
+    {
+      "rank": 48,
+      "name": "Reson8",
+      "provider": "Reson8",
+      "wer": 3.39,
+      "speedFactor": 362.2,
+      "price": 0
+    },
+    {
+      "rank": 49,
       "name": "Rev AI",
       "provider": "Rev AI",
       "wer": 5.92,
@@ -382,7 +398,7 @@
       "price": 0
     },
     {
-      "rank": 48,
+      "rank": 50,
       "name": "Smallest.ai",
       "provider": "Smallest.ai",
       "wer": 3.33,
@@ -390,39 +406,39 @@
       "price": 0
     },
     {
-      "rank": 49,
+      "rank": 51,
       "name": "Soniox",
       "provider": "Soniox",
       "wer": 3.81,
-      "speedFactor": 66.9,
-      "price": 0
-    },
-    {
-      "rank": 50,
-      "name": "Speechmatics",
-      "provider": "Speechmatics",
-      "wer": 4.87,
-      "speedFactor": 201,
-      "price": 0
-    },
-    {
-      "rank": 51,
-      "name": "Speechmatics",
-      "provider": "Speechmatics",
-      "wer": 5.12,
-      "speedFactor": 101.9,
+      "speedFactor": 66.5,
       "price": 0
     },
     {
       "rank": 52,
       "name": "Speechmatics",
       "provider": "Speechmatics",
-      "wer": 4.05,
-      "speedFactor": 43.8,
+      "wer": 4.87,
+      "speedFactor": 202.5,
       "price": 0
     },
     {
       "rank": 53,
+      "name": "Speechmatics",
+      "provider": "Speechmatics",
+      "wer": 5.12,
+      "speedFactor": 99.3,
+      "price": 0
+    },
+    {
+      "rank": 54,
+      "name": "Speechmatics",
+      "provider": "Speechmatics",
+      "wer": 4.05,
+      "speedFactor": 45.4,
+      "price": 0
+    },
+    {
+      "rank": 55,
       "name": "StepFun",
       "provider": "StepFun",
       "wer": 4.67,
@@ -430,71 +446,95 @@
       "price": 0
     },
     {
-      "rank": 54,
+      "rank": 56,
       "name": "StepFun",
       "provider": "StepFun",
       "wer": 2.5,
-      "speedFactor": 85.6,
-      "price": 0
-    },
-    {
-      "rank": 55,
-      "name": "Groq",
-      "provider": "v3 Turbo",
-      "wer": 4.62,
-      "speedFactor": 422.7,
-      "price": 0
-    },
-    {
-      "rank": 56,
-      "name": "Telnyx",
-      "provider": "Telnyx",
-      "wer": 5.53,
-      "speedFactor": 31.5,
+      "speedFactor": 85,
       "price": 0
     },
     {
       "rank": 57,
-      "name": "fal.ai",
-      "provider": "large-v3",
-      "wer": 4.69,
-      "speedFactor": 161.6,
+      "name": "Groq",
+      "provider": "v3 Turbo",
+      "wer": 4.62,
+      "speedFactor": 416.7,
       "price": 0
     },
     {
       "rank": 58,
-      "name": "Replicate",
-      "provider": "large-v3",
-      "wer": 5.65,
-      "speedFactor": 80.8,
+      "name": "Telnyx",
+      "provider": "Telnyx",
+      "wer": 5.53,
+      "speedFactor": 31.6,
       "price": 0
     },
     {
       "rank": 59,
-      "name": "Replicate",
+      "name": "fal.ai",
       "provider": "large-v3",
-      "wer": 10.06,
-      "speedFactor": 3.1,
+      "wer": 4.69,
+      "speedFactor": 164.3,
       "price": 0
     },
     {
       "rank": 60,
-      "name": "fal.ai",
+      "name": "Replicate",
       "provider": "large-v3",
-      "wer": 4.07,
-      "speedFactor": 107.3,
+      "wer": 5.65,
+      "speedFactor": 80.7,
       "price": 0
     },
     {
       "rank": 61,
-      "name": "Together AI",
+      "name": "Replicate",
       "provider": "large-v3",
-      "wer": 4.53,
-      "speedFactor": 259.1,
+      "wer": 10.06,
+      "speedFactor": 3,
       "price": 0
     },
     {
       "rank": 62,
+      "name": "Groq",
+      "provider": "large-v3",
+      "wer": 4.49,
+      "speedFactor": 311.1,
+      "price": 0
+    },
+    {
+      "rank": 63,
+      "name": "fal.ai",
+      "provider": "large-v3",
+      "wer": 4.07,
+      "speedFactor": 102.6,
+      "price": 0
+    },
+    {
+      "rank": 64,
+      "name": "DeepInfra",
+      "provider": "large-v3",
+      "wer": 6.41,
+      "speedFactor": 132.9,
+      "price": 0
+    },
+    {
+      "rank": 65,
+      "name": "Together AI",
+      "provider": "large-v3",
+      "wer": 4.53,
+      "speedFactor": 271.9,
+      "price": 0
+    },
+    {
+      "rank": 66,
+      "name": "Replicate",
+      "provider": "large-v3",
+      "wer": 4.11,
+      "speedFactor": 68.9,
+      "price": 0
+    },
+    {
+      "rank": 67,
       "name": "OpenAI",
       "provider": "large-v2",
       "wer": 4.06,
@@ -502,19 +542,27 @@
       "price": 0
     },
     {
-      "rank": 63,
+      "rank": 68,
+      "name": "Replicate",
+      "provider": "large-v2",
+      "wer": 4.16,
+      "speedFactor": 2.3,
+      "price": 0
+    },
+    {
+      "rank": 69,
+      "name": "Zoom",
+      "provider": "Zoom",
+      "wer": 2.75,
+      "speedFactor": 128.4,
+      "price": 0
+    },
+    {
+      "rank": 70,
       "name": "Zoom",
       "provider": "Zoom",
       "wer": 2.06,
       "speedFactor": 191.2,
-      "price": 0
-    },
-    {
-      "rank": 64,
-      "name": "Zoom",
-      "provider": "Zoom",
-      "wer": 2.75,
-      "speedFactor": 128.2,
       "price": 0
     }
   ]
