@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T04:38:03.127Z",
+  "updatedAt": "2026-12-03T18:01:55.576Z",
   "source": "artificialanalysis.ai",
   "total": 138,
   "models": [
@@ -1466,7 +1466,7 @@
       "provider": "StepFun",
       "intelligenceIndex": 40.3986490634184,
       "speed": 135.080143675639,
-      "costPerTask": 2.5330700269102397,
+      "costPerTask": 1.4778679694074635,
       "verbosity": 79828947,
       "latency": 0.920823244500014,
       "promptPrice": 1,
