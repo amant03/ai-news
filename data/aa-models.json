@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-04T05:45:53.405Z",
+  "updatedAt": "2026-12-04T10:13:25.208Z",
   "source": "artificialanalysis.ai",
-  "total": 138,
+  "total": 139,
   "models": [
     {
       "slug": "claude-opus-5",
@@ -290,7 +290,7 @@
       "license": "Apache 2.0",
       "released": "2026-08-14",
       "family": "open-weights",
-      "isReasoning": true,
+      "isReasoning": false,
       "inputModalities": "text, image, video",
       "outputModalities": "text",
       "evals": {
@@ -3907,6 +3907,32 @@
       "evals": {
         "omniscience": 19.066666666666666,
         "automationBench": 0.6904749317975004
+      }
+    },
+    {
+      "slug": "qwen4-35b-a3b",
+      "name": "Qwen4 35B A3B (Xhigh)",
+      "shortName": "Qwen4 35B A3B (xhigh)",
+      "provider": "Alibaba",
+      "intelligenceIndex": 24.714610711491,
+      "speed": null,
+      "costPerTask": 0.5523201843163653,
+      "verbosity": 174569077,
+      "latency": null,
+      "promptPrice": 0.06,
+      "completionPrice": 0.36,
+      "context": "984K",
+      "params": "57B",
+      "license": "Apache 2.0",
+      "released": "2026-12-04",
+      "family": "open-weights",
+      "isReasoning": true,
+      "inputModalities": "text, image, video",
+      "outputModalities": "text",
+      "evals": {
+        "omniscience": 2.3666666666666667,
+        "automationBench": 0.5788816256657089,
+        "mmmuPro": 0.763005780346821
       }
     }
   ]
