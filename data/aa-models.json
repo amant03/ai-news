@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-04T10:13:25.208Z",
+  "updatedAt": "2026-12-04T20:41:22.342Z",
   "source": "artificialanalysis.ai",
-  "total": 139,
+  "total": 141,
   "models": [
     {
       "slug": "claude-opus-5",
@@ -1539,7 +1539,7 @@
       "license": "MIT",
       "released": "2026-09-21",
       "family": "open-weights",
-      "isReasoning": true,
+      "isReasoning": false,
       "inputModalities": "text, image, speech, video",
       "outputModalities": "text",
       "evals": {
@@ -3922,7 +3922,7 @@
       "promptPrice": 0.06,
       "completionPrice": 0.36,
       "context": "984K",
-      "params": "57B",
+      "params": "35B",
       "license": "Apache 2.0",
       "released": "2026-12-04",
       "family": "open-weights",
@@ -3933,6 +3933,55 @@
         "omniscience": 2.3666666666666667,
         "automationBench": 0.5788816256657089,
         "mmmuPro": 0.763005780346821
+      }
+    },
+    {
+      "slug": "minimax-m4",
+      "name": "MiniMax-M4",
+      "shortName": "MiniMax-M4",
+      "provider": "MiniMax",
+      "intelligenceIndex": 46.6982704751241,
+      "speed": null,
+      "costPerTask": 1.7372760684669335,
+      "verbosity": 142989074,
+      "latency": null,
+      "promptPrice": 0.8,
+      "completionPrice": 3.1,
+      "context": "1M",
+      "params": "2.7T",
+      "released": "2026-12-03",
+      "family": "closed",
+      "isReasoning": true,
+      "inputModalities": "text, image",
+      "outputModalities": "text",
+      "evals": {
+        "omniscience": 16.4,
+        "automationBench": 0.7058990724387026,
+        "mmmuPro": 0.814450867052023
+      }
+    },
+    {
+      "slug": "glm-5-4",
+      "name": "GLM-5.4 (Max)",
+      "shortName": "GLM-5.4 (max)",
+      "provider": "Z AI",
+      "intelligenceIndex": 41.6819477980116,
+      "speed": null,
+      "costPerTask": 5.082486405093092,
+      "verbosity": 122783017,
+      "latency": null,
+      "promptPrice": 1.4,
+      "completionPrice": 4.4,
+      "context": "1M",
+      "released": "2026-12-02",
+      "family": "closed",
+      "isReasoning": true,
+      "inputModalities": "text, image, video",
+      "outputModalities": "text",
+      "evals": {
+        "omniscience": 17.2,
+        "automationBench": 0.6937384086152067,
+        "mmmuPro": 0.794219653179191
       }
     }
   ]
