@@ -1,82 +1,115 @@
 // Reads files committed by the GitHub Actions agent (data/news.json etc.)
 // so the deployed app serves fresh data without waiting for a Vercel rebuild.
 //
-// Private repos cannot use anonymous raw.githubusercontent.com (404). Prefer
-// the Git Data API (works for files >1MB such as news.json). Set
-// GITHUB_DATA_TOKEN in Vercel with "Contents: Read".
+// The repo is public, so the read path must never depend on a secret: an
+// expired/revoked GITHUB_DATA_TOKEN in Vercel silently broke every fetch for
+// months (all three fallbacks sent the bad token), while the deployed site
+// kept serving its build-time snapshot. We therefore try anonymous raw first
+// and only use the token as a fallback (private forks / rate limits).
 //
 // commitFilesToRepo() needs "Contents: Read and write".
 // dispatchWorkflow() needs "Actions: Read and write".
-const DATA_REPO = process.env.DATA_REPO;
 const DATA_BRANCH = process.env.DATA_BRANCH || 'main';
 
-function authHeaders(extra?: Record<string, string>): Record<string, string> {
-  const token = process.env.GITHUB_DATA_TOKEN;
+/**
+ * Data repo slug. Prefers DATA_REPO, falling back to the Vercel-provided git
+ * metadata so a missing env var cannot disable live data by itself.
+ */
+function dataRepo(): string | null {
+  const explicit = process.env.DATA_REPO?.trim();
+  if (explicit) return explicit;
+  const owner = process.env.VERCEL_GIT_REPO_OWNER?.trim();
+  const slug = process.env.VERCEL_GIT_REPO_SLUG?.trim();
+  return owner && slug ? `${owner}/${slug}` : null;
+}
+
+function authHeaders(token: string | null, accept: string): Record<string, string> {
   return {
-    Accept: 'application/vnd.github+json',
+    Accept: accept,
     'X-GitHub-Api-Version': '2022-11-28',
     'User-Agent': 'ai-news-app',
     ...(token ? { Authorization: `Bearer ${token}` } : {}),
-    ...extra,
   };
 }
 
-export async function fetchCommittedFile(filePath: string, timeoutMs = 25000): Promise<string | null> {
-  if (!DATA_REPO) return null;
-  const token = process.env.GITHUB_DATA_TOKEN;
-  const signal = AbortSignal.timeout(timeoutMs);
-
-  // 1. Contents API with raw accept — one request, works for files <1MB (status.json).
+/** One GET that never throws and never outlives the caller's deadline. */
+async function readText(
+  url: string,
+  accept: string,
+  token: string | null,
+  signal: AbortSignal
+): Promise<string | null> {
   try {
-    const res = await fetch(
-      `https://api.github.com/repos/${DATA_REPO}/contents/${filePath}?ref=${encodeURIComponent(DATA_BRANCH)}`,
-      { signal, cache: 'no-store', headers: authHeaders({ Accept: 'application/vnd.github.raw' }) }
-    );
-    if (res.ok) {
-      const text = await res.text();
-      if (text && !text.startsWith('{"message":')) return text;
-    }
-  } catch {
-    /* fall through */
-  }
-
-  // 2. raw.githubusercontent.com (public repos, or PAT that raw accepts).
-  try {
-    const headers: Record<string, string> = { 'User-Agent': 'ai-news-app' };
-    if (token) {
-      headers.Authorization = `Bearer ${token}`;
-      headers.Accept = 'application/vnd.githubusercontent.raw';
-    }
-    const res = await fetch(`https://raw.githubusercontent.com/${DATA_REPO}/${DATA_BRANCH}/${filePath}`, {
+    const res = await fetch(url, {
       signal,
       cache: 'no-store',
-      headers,
+      headers: authHeaders(token, accept),
     });
-    if (res.ok) return await res.text();
+    if (!res.ok) return null;
+    const text = await res.text();
+    // A raw-accept request can still yield an API error envelope through
+    // proxies; treat it as a miss so callers fall through to the next path.
+    if (!text || text.startsWith('{"message":')) return null;
+    return text;
   } catch {
-    /* fall through */
+    return null;
+  }
+}
+
+/**
+ * Read a committed file. Tries, in order:
+ *   1. anonymous raw.githubusercontent (public repos — the normal case)
+ *   2. authenticated raw (private repos)
+ *   3. Contents API (authenticated, then anonymous; files < 1 MB)
+ *   4. Git blob via tree SHA (authenticated; files > 1 MB in private repos)
+ * Every attempt shares one deadline, so a slow GitHub cannot hold a request
+ * open for timeoutMs × attempts.
+ */
+export async function fetchCommittedFile(filePath: string, timeoutMs = 25000): Promise<string | null> {
+  const repo = dataRepo();
+  if (!repo) return null;
+  const token = process.env.GITHUB_DATA_TOKEN || null;
+  const deadline = Date.now() + timeoutMs;
+  const signal = () => AbortSignal.timeout(Math.max(500, deadline - Date.now()));
+
+  const rawUrl = `https://raw.githubusercontent.com/${repo}/${DATA_BRANCH}/${filePath}`;
+
+  // 1. Anonymous raw — works for public repos and ignores a stale token.
+  const anonymous = await readText(rawUrl, 'text/plain', null, signal());
+  if (anonymous) return anonymous;
+
+  // 2. Authenticated raw — needed for private repos.
+  if (token) {
+    const authed = await readText(rawUrl, 'text/plain', token, signal());
+    if (authed) return authed;
   }
 
-  // 3. Git blob via tree SHA — needed for private files >1MB (news.json).
+  // 3. Contents API with raw accept (single request, files < 1 MB).
+  const apiUrl = `https://api.github.com/repos/${repo}/contents/${filePath}?ref=${encodeURIComponent(DATA_BRANCH)}`;
+  if (token) {
+    const viaApi = await readText(apiUrl, 'application/vnd.github.raw', token, signal());
+    if (viaApi) return viaApi;
+  }
+  const viaApiAnon = await readText(apiUrl, 'application/vnd.github.raw', null, signal());
+  if (viaApiAnon) return viaApiAnon;
+
+  // 4. Git blob via tree SHA — private files larger than 1 MB (news.json).
   if (token) {
     try {
       const treeRes = await fetch(
-        `https://api.github.com/repos/${DATA_REPO}/git/trees/${encodeURIComponent(DATA_BRANCH)}?recursive=1`,
-        { signal, cache: 'no-store', headers: authHeaders() }
+        `https://api.github.com/repos/${repo}/git/trees/${encodeURIComponent(DATA_BRANCH)}?recursive=1`,
+        { signal: signal(), cache: 'no-store', headers: authHeaders(token, 'application/vnd.github+json') }
       );
       if (treeRes.ok) {
         const tree = (await treeRes.json()) as { tree?: Array<{ path: string; sha: string; type: string }> };
         const entry = tree.tree?.find(t => t.path === filePath && t.type === 'blob');
         if (entry?.sha) {
-          const blobRes = await fetch(`https://api.github.com/repos/${DATA_REPO}/git/blobs/${entry.sha}`, {
-            signal,
-            cache: 'no-store',
-            headers: authHeaders({ Accept: 'application/vnd.github.raw' }),
-          });
-          if (blobRes.ok) {
-            const text = await blobRes.text();
-            if (text) return text;
-          }
+          return await readText(
+            `https://api.github.com/repos/${repo}/git/blobs/${entry.sha}`,
+            'application/vnd.github.raw',
+            token,
+            signal()
+          );
         }
       }
     } catch {
@@ -122,18 +155,19 @@ export async function commitFilesToRepo(
   message: string,
   timeoutMs = 60000
 ): Promise<{ ok: boolean; error?: string; commitSha?: string }> {
+  const repo = dataRepo();
   const token = process.env.GITHUB_DATA_TOKEN;
-  if (!DATA_REPO || !token) return { ok: false, error: 'DATA_REPO or GITHUB_DATA_TOKEN not configured' };
+  if (!repo || !token) return { ok: false, error: 'DATA_REPO or GITHUB_DATA_TOKEN not configured' };
   if (files.length === 0) return { ok: false, error: 'no files to commit' };
 
-  const apiBase = `https://api.github.com/repos/${DATA_REPO}`;
+  const apiBase = `https://api.github.com/repos/${repo}`;
   let aborted = false;
 
   async function gh<T>(method: string, urlPath: string, body?: unknown): Promise<T> {
     if (aborted) throw new Error('aborted');
     const res = await fetch(`${apiBase}${urlPath}`, {
       method,
-      headers: authHeaders(body ? { 'Content-Type': 'application/json' } : undefined),
+      headers: authHeaders(token!, 'application/vnd.github+json'),
       body: body ? JSON.stringify(body) : undefined,
       signal: AbortSignal.timeout(timeoutMs),
       cache: 'no-store',
@@ -192,14 +226,15 @@ export async function dispatchWorkflow(
   workflowFile: string,
   timeoutMs = 15000
 ): Promise<{ ok: boolean; error?: string }> {
+  const repo = dataRepo();
   const token = process.env.GITHUB_DATA_TOKEN;
-  if (!DATA_REPO || !token) return { ok: false, error: 'DATA_REPO or GITHUB_DATA_TOKEN not configured' };
+  if (!repo || !token) return { ok: false, error: 'DATA_REPO or GITHUB_DATA_TOKEN not configured' };
   try {
     const res = await fetch(
-      `https://api.github.com/repos/${DATA_REPO}/actions/workflows/${workflowFile}/dispatches`,
+      `https://api.github.com/repos/${repo}/actions/workflows/${workflowFile}/dispatches`,
       {
         method: 'POST',
-        headers: authHeaders({ 'Content-Type': 'application/json' }),
+        headers: authHeaders(token, 'application/vnd.github+json'),
         body: JSON.stringify({ ref: DATA_BRANCH }),
         signal: AbortSignal.timeout(timeoutMs),
         cache: 'no-store',

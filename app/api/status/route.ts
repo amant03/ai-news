@@ -7,8 +7,8 @@ export async function GET() {
   let status: Record<string, unknown>;
 
   // On Vercel, prefer the committed status.json from GitHub raw for live health data.
-  if (process.env.VERCEL === '1' && process.env.DATA_REPO) {
-    const raw = await fetchCommittedFile('data/status.json', 10000);
+  if (process.env.VERCEL === '1') {
+    const raw = await fetchCommittedFile('data/status.json', 6000);
     try {
       status = raw ? JSON.parse(raw) : (readStatus() as unknown as Record<string, unknown>);
     } catch {

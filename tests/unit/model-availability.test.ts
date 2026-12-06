@@ -47,9 +47,16 @@ describe('harnessesFor', () => {
 
 describe('harnessesFor (real board)', () => {
   it('finds harnesses for a frontier model', () => {
-    const hits = harnessesFor({ name: 'GPT Sol Latest', provider: 'OpenAI' }, CODING_AGENTS);
+    // Derive the frontier model from the live board instead of hardcoding a
+    // name: the scraped lineup changes every few weeks and a fixed name made
+    // this test fail silently after the data refreshed.
+    const top = [...CODING_AGENTS].sort((a, b) => b.index - a.index)[0];
+    expect(top).toBeTruthy();
+    const modelPart = top.label.split(' - ').slice(1).join(' - ').replace(/\s*\(.*?\)\s*$/, '');
+    expect(modelPart).not.toBe('');
+    const hits = harnessesFor({ name: modelPart, provider: top.provider }, CODING_AGENTS);
     expect(hits.length).toBeGreaterThan(0);
-    expect(hits[0].harness).toBeTruthy();
+    expect(hits.map(h => h.harness)).toContain(top.label.split(' - ')[0]);
   });
 });
 

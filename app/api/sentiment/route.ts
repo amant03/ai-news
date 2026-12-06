@@ -8,10 +8,10 @@ let memoryCache: { items: Array<{ published_at: string; [k: string]: unknown }>;
 
 async function loadItems(): Promise<Array<{ published_at: string; [k: string]: unknown }>> {
   // On serverless, prefer the freshest committed store over the deploy snapshot.
-  if (process.env.VERCEL === '1' && process.env.DATA_REPO) {
+  if (process.env.VERCEL === '1') {
     const now = Date.now();
     if (memoryCache && now - memoryCache.at < CACHE_TTL_MS) return memoryCache.items;
-    const text = await fetchCommittedFile('data/news.json');
+    const text = await fetchCommittedFile('data/news.json', 8000);
     if (text) {
       try {
         const parsed = JSON.parse(text) as { items?: Array<{ published_at: string }> };

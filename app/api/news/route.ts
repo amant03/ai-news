@@ -15,7 +15,9 @@ const CACHE_TTL_MS = 60_000;
 let memoryCache: { data: string; at: number } | null = null;
 
 async function getRawFromGithub(): Promise<string | null> {
-  return fetchCommittedFile('data/news.json', 25000);
+  // Capped so a slow/unreachable GitHub degrades to the bundled snapshot in
+  // seconds instead of holding the request open.
+  return fetchCommittedFile('data/news.json', 8000);
 }
 
 function readLocalStore(): string | null {

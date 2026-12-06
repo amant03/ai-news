@@ -111,6 +111,33 @@ async function main() {
   } catch { /* ignore */ }
   check('openrouter parity', orCount > 0 && models.length > orCount * 0.2, `openrouter lists ${orCount}, we track ${models.length}`);
 
+  // 7. The deployed site actually serves the fresh data. The repo can be
+  // perfectly healthy while production reads a stale build-time snapshot
+  // (the Sep–Dec 2026 outage: a revoked token broke every runtime fetch),
+  // so this is the check that catches real staleness.
+  const liveUrl = process.env.LIVE_SITE_URL || 'https://ai-news-one-sigma.vercel.app';
+  try {
+    const res = await fetch(`${liveUrl}/api/news?limit=1`, {
+      signal: AbortSignal.timeout(20000),
+      cache: 'no-store',
+      headers: { 'User-Agent': 'ai-news-healthcheck' },
+    });
+    if (!res.ok) {
+      check('live site data', false, `${liveUrl}/api/news -> HTTP ${res.status}`);
+    } else {
+      const body = (await res.json()) as { lastUpdated?: string };
+      const ts = body.lastUpdated ? new Date(body.lastUpdated).getTime() : NaN;
+      const ageH = Number.isFinite(ts) ? (Date.now() - ts) / 3600000 : Infinity;
+      check(
+        'live site data fresh',
+        Number.isFinite(ts) && ageH < 12,
+        Number.isFinite(ageH) ? `lastUpdated ${body.lastUpdated} (${ageH.toFixed(1)}h old)` : 'no lastUpdated in response'
+      );
+    }
+  } catch {
+    check('live site data', false, `${liveUrl} unreachable`);
+  }
+
   const failed = results.filter(r => !r.ok);
   console.log(`[check-data] ${results.length - failed.length}/${results.length} checks passed`);
   if (failed.length > 0) {
