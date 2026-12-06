@@ -78,6 +78,36 @@ loop. So `/api/cron` never runs the agent inline: it checks data freshness and
 typecheck → vitest → build → Playwright) is a separate workflow from the data
 jobs — pipeline and product gates stay independent.
 
+## 6. Data freshness has redundant paths (`lib/github-data.ts`, `vercel.json`, `.github/workflows/`)
+
+The Sep–Dec 2026 outage was not one bug but three stacked:
+
+1. A revoked `GITHUB_DATA_TOKEN` in Vercel was sent on every read attempt, so
+   all three GitHub fallbacks failed even though the repo is public. Reads now
+   try anonymous `raw.githubusercontent.com` **first** and treat the token as
+   an optional private-repo/rate-limit fallback. A stale secret can no longer
+   poison public reads.
+2. `ignoreCommand` skipped every `chore: refresh` build, so the serverless
+   bundle stayed frozen at the last code deploy. It is removed: every data
+   commit rebuilds, so even a read failure cannot stay stale for long.
+3. `models.yml` generated `data/aa-providers.json` but never committed it.
+   Now staged alongside the other snapshots.
+
+Recovery layers today:
+
+- **Normal:** the 4-hour agent commits data; the app reads it at request time.
+- **Read failure:** the rebuild triggered by that same commit refreshes the bundle.
+- **Pipeline stopped:** the 4-hour health check re-dispatches `agent.yml` when
+  the committed snapshot is older than 8 h, and still fails red (email) if the
+  live site itself is stale.
+- **Observability:** `/api/status` exposes `lastRun`; the header shows
+  "Synced Xh ago", so staleness is visible, not silent.
+
+The one operational requirement left is the Vercel secret: reads no longer need
+`GITHUB_DATA_TOKEN`, but newsletter signups, engagement writes and the daily
+cron→Actions dispatch still require a valid token with `Contents: write` and
+`Actions: write`. Rotate it when it expires; everything else is unattended.
+
 ## Appendix — resume bullets (draft, all demonstrable)
 
 - Built and operate an autonomous AI-news platform ingesting 9 source types

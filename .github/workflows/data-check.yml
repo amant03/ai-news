@@ -1,12 +1,15 @@
 name: Data Health Check
 
-# Basic automation every 8 hours: validates the site's data is fresh and
-# complete, and cross-checks the live sources (Artificial Analysis,
-# OpenRouter) for drift. Read-only — commits nothing. A red run notifies
-# the repo owner via GitHub's built-in Actions failure email.
+# Runs every 4 hours: validates the site's data is fresh and complete, checks
+# the deployed site, and cross-checks live sources for drift. Read-only.
+#
+# Self-healing: when the committed snapshot is older than 8h (a stopped or
+# badly delayed agent), this job re-dispatches agent.yml instead of only
+# emailing. That closes the "schedule silently stopped" failure mode; a red
+# run still notifies the repo owner.
 on:
   schedule:
-    - cron: "0 */8 * * *"
+    - cron: "0 */4 * * *"
   workflow_dispatch:
 
 concurrency:
@@ -19,6 +22,7 @@ jobs:
     timeout-minutes: 10
     permissions:
       contents: read
+      actions: write # allow gh workflow run for the self-heal step
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -34,3 +38,19 @@ jobs:
 
       - name: Run data health check
         run: npx tsx scripts/check-data.ts
+
+      # Runs even when the check above fails, so a stale snapshot is retried
+      # immediately rather than waiting for the next scheduled agent run.
+      - name: Re-dispatch the news agent if the snapshot is stale
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          AGE_H=$(node -e "const s=require('./data/status.json');const t=Date.parse(s.lastRun||s.lastSuccess||0);console.log(((Date.now()-t)/3600000).toFixed(1))")
+          echo "Committed snapshot age: ${AGE_H}h"
+          if node -e "process.exit(parseFloat(process.argv[1]) > 8 ? 0 : 1)" "$AGE_H"; then
+            echo "Snapshot is stale (> 8h) — dispatching agent.yml"
+            gh workflow run agent.yml --ref main
+          else
+            echo "Snapshot is fresh — no dispatch needed"
+          fi
