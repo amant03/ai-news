@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T05:56:43.858Z",
+  "updatedAt": "2026-12-06T14:13:17.745Z",
   "source": "openrouter",
   "total": 107,
   "models": {
@@ -3119,6 +3119,21 @@
           "outputPrice": 0.5
         },
         {
+          "name": "Alibaba",
+          "context": "1M",
+          "license": "—",
+          "functionCalling": true,
+          "jsonMode": true,
+          "costPerTask": 0.0029,
+          "speed": null,
+          "firstChunk": null,
+          "totalResponse": null,
+          "reasoningTime": null,
+          "blendedPrice": 0.27,
+          "inputPrice": 0.18,
+          "outputPrice": 0.53
+        },
+        {
           "name": "SiliconFlow",
           "context": "1.0M",
           "license": "fp8",
@@ -3132,21 +3147,6 @@
           "blendedPrice": 0.33,
           "inputPrice": 0.22,
           "outputPrice": 0.66
-        },
-        {
-          "name": "Alibaba",
-          "context": "1M",
-          "license": "—",
-          "functionCalling": true,
-          "jsonMode": true,
-          "costPerTask": 0.0056,
-          "speed": null,
-          "firstChunk": null,
-          "totalResponse": null,
-          "reasoningTime": null,
-          "blendedPrice": 0.53,
-          "inputPrice": 0.35,
-          "outputPrice": 1.06
         },
         {
           "name": "Chutes",
@@ -9275,6 +9275,21 @@
           "outputPrice": 0.3
         },
         {
+          "name": "Relace",
+          "context": "1.0M",
+          "license": "fp4",
+          "functionCalling": true,
+          "jsonMode": true,
+          "costPerTask": 0.0015,
+          "speed": null,
+          "firstChunk": null,
+          "totalResponse": null,
+          "reasoningTime": null,
+          "blendedPrice": 0.14,
+          "inputPrice": 0.08,
+          "outputPrice": 0.33
+        },
+        {
           "name": "Wafer",
           "context": "1.0M",
           "license": "mxfp4",
@@ -9288,6 +9303,21 @@
           "blendedPrice": 0.16,
           "inputPrice": 0.04,
           "outputPrice": 0.5
+        },
+        {
+          "name": "Alibaba",
+          "context": "1M",
+          "license": "—",
+          "functionCalling": true,
+          "jsonMode": true,
+          "costPerTask": 0.0016,
+          "speed": null,
+          "firstChunk": null,
+          "totalResponse": null,
+          "reasoningTime": null,
+          "blendedPrice": 0.16,
+          "inputPrice": 0.09,
+          "outputPrice": 0.36
         },
         {
           "name": "Baidu",
@@ -9380,21 +9410,6 @@
           "outputPrice": 0.64
         },
         {
-          "name": "Relace",
-          "context": "1.0M",
-          "license": "fp4",
-          "functionCalling": true,
-          "jsonMode": true,
-          "costPerTask": 0.0022,
-          "speed": null,
-          "firstChunk": null,
-          "totalResponse": null,
-          "reasoningTime": null,
-          "blendedPrice": 0.22,
-          "inputPrice": 0.12,
-          "outputPrice": 0.5
-        },
-        {
           "name": "Fireworks",
           "context": "1.0M",
           "license": "—",
@@ -9483,21 +9498,6 @@
           "blendedPrice": 0.31,
           "inputPrice": 0.21,
           "outputPrice": 0.62
-        },
-        {
-          "name": "Alibaba",
-          "context": "1M",
-          "license": "—",
-          "functionCalling": true,
-          "jsonMode": true,
-          "costPerTask": 0.0032,
-          "speed": null,
-          "firstChunk": null,
-          "totalResponse": null,
-          "reasoningTime": null,
-          "blendedPrice": 0.32,
-          "inputPrice": 0.18,
-          "outputPrice": 0.72
         },
         {
           "name": "PrimeIntellect",
