@@ -1,0 +1,45 @@
+name: Data Staleness Alert
+
+# Hourly watchdog: if AI Pulse stops updating for more than 8 hours, open a
+# GitHub issue assigned to the repo owner. GitHub emails issue notifications,
+# so it reaches the owner as soon as the next hourly check runs, and the issue
+# closes itself when data is fresh again.
+#
+# Dependency-free on purpose: checkout + Node only, so a broken lockfile or
+# npm outage cannot take the alerting down with it.
+on:
+  schedule:
+    - cron: "23 * * * *"
+  workflow_dispatch:
+    inputs:
+      force_stale:
+        description: "Create a test alert even if data is fresh"
+        required: false
+        type: boolean
+        default: false
+
+concurrency:
+  group: ai-news-staleness-alert
+  cancel-in-progress: false
+
+jobs:
+  alert:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      issues: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check freshness and manage the alert issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          LIVE_SITE_URL: https://ai-news-one-sigma.vercel.app
+        run: |
+          if [ "${{ github.event.inputs.force_stale }}" = "true" ]; then
+            node scripts/stale-alert.mjs --act --force-stale
+          else
+            node scripts/stale-alert.mjs --act
+          fi

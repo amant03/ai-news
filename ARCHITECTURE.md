@@ -100,6 +100,10 @@ Recovery layers today:
 - **Pipeline stopped:** the 4-hour health check re-dispatches `agent.yml` when
   the committed snapshot is older than 8 h, and still fails red (email) if the
   live site itself is stale.
+- **Notification:** an hourly watchdog (`.github/workflows/data-alert.yml`)
+  opens a GitHub issue assigned to the repo owner when news is > 8 h or models
+  are > 36 h stale, and closes it automatically on recovery. GitHub emails
+  issue notifications, so nobody has to watch a dashboard.
 - **Observability:** `/api/status` exposes `lastRun`; the header shows
   "Synced Xh ago", so staleness is visible, not silent.
 
