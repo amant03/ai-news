@@ -69,22 +69,24 @@ export default function BotWidget() {
       {open && <ChatPanel onClose={() => setOpen(false)} title="Pulse Bot" />}
 
       {!open && nudge > 0 && !dismissed && (
-        <button
-          onClick={() => setOpen(true)}
-          className="animate-fade-up max-w-[220px] rounded-2xl rounded-br-md border border-[var(--color-line)] bg-[var(--card)] px-3.5 py-2.5 text-left text-[12px] leading-snug text-[var(--fore)] shadow-[0_12px_32px_-8px_rgba(0,0,0,0.35)] hover:border-[var(--mut)]/50 transition-colors"
-        >
-          {NUDGES[(nudge - 1) % NUDGES.length]}
-          <span
-            role="button"
+        <div className="animate-fade-up relative max-w-[220px]">
+          <button
+            onClick={() => setOpen(true)}
+            className="w-full rounded-2xl rounded-br-md border border-[var(--color-line)] bg-[var(--card)] px-3.5 py-2.5 pr-8 text-left text-[12px] leading-snug text-[var(--fore)] shadow-[0_12px_32px_-8px_rgba(0,0,0,0.35)] hover:border-[var(--mut)]/50 transition-colors"
+          >
+            {NUDGES[(nudge - 1) % NUDGES.length]}
+          </button>
+          {/* Sibling, not nested: an interactive control inside a button is
+              invalid and confusing for screen readers (axe: nested-interactive). */}
+          <button
+            type="button"
             aria-label="Dismiss"
-            tabIndex={0}
-            onClick={e => { e.stopPropagation(); dismiss(); }}
-            onKeyDown={e => { if (e.key === 'Enter' || e.key === ' ') { e.stopPropagation(); dismiss(); } }}
-            className="ml-2 text-[var(--dim)] hover:text-[var(--fore)]"
+            onClick={dismiss}
+            className="absolute right-1.5 top-1.5 rounded p-1 text-[var(--dim)] hover:text-[var(--fore)] transition-colors"
           >
             ✕
-          </span>
-        </button>
+          </button>
+        </div>
       )}
 
       <button

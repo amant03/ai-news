@@ -1,6 +1,10 @@
 import { test, expect } from '@playwright/test';
 import AxeBuilder from '@axe-core/playwright';
 
+// The pages are large (full model tables + chart SVGs); axe needs more than
+// the default 30s to walk them in CI.
+test.setTimeout(90_000);
+
 /** Axe scan: 0 critical/serious issues on the three highest-traffic routes. */
 for (const route of ['/', '/models', '/chat']) {
   test(`${route} has no serious accessibility violations`, async ({ page }) => {
