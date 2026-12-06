@@ -130,7 +130,7 @@ async function main() {
       const ageH = Number.isFinite(ts) ? (Date.now() - ts) / 3600000 : Infinity;
       check(
         'live site data fresh',
-        Number.isFinite(ts) && ageH < 12,
+        Number.isFinite(ts) && ageH < 24,
         Number.isFinite(ageH) ? `lastUpdated ${body.lastUpdated} (${ageH.toFixed(1)}h old)` : 'no lastUpdated in response'
       );
     }

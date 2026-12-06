@@ -86,7 +86,7 @@ jobs:
               } catch (e) { console.log('Skip', f); }
             }
           "
-          git add data/t2i-models.json data/image-editing-models.json data/text-to-video-models.json data/image-to-video-models.json data/video-editing-models.json data/speech-to-text-models.json data/text-to-speech-models.json data/aa-models.json data/coding-agents.json data/ai-trends.json
+          git add data/t2i-models.json data/image-editing-models.json data/text-to-video-models.json data/image-to-video-models.json data/video-editing-models.json data/speech-to-text-models.json data/text-to-speech-models.json data/aa-models.json data/aa-providers.json data/coding-agents.json data/ai-trends.json data/models-slim.json
           if git diff --cached --quiet; then
             echo "No leaderboard changes to commit"
           else
