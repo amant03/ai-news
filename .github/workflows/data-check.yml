@@ -41,16 +41,25 @@ jobs:
 
       # Runs even when the check above fails, so a stale snapshot is retried
       # immediately rather than waiting for the next scheduled agent run.
-      - name: Re-dispatch the news agent if the snapshot is stale
+      - name: Re-dispatch stale jobs
         if: always()
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           AGE_H=$(node -e "const s=require('./data/status.json');const t=Date.parse(s.lastRun||s.lastSuccess||0);console.log(((Date.now()-t)/3600000).toFixed(1))")
-          echo "Committed snapshot age: ${AGE_H}h"
+          echo "News snapshot age: ${AGE_H}h"
           if node -e "process.exit(parseFloat(process.argv[1]) > 8 ? 0 : 1)" "$AGE_H"; then
-            echo "Snapshot is stale (> 8h) — dispatching agent.yml"
+            echo "News is stale (> 8h) — dispatching agent.yml"
             gh workflow run agent.yml --ref main
           else
-            echo "Snapshot is fresh — no dispatch needed"
+            echo "News is fresh — no dispatch needed"
+          fi
+
+          MODELS_AGE=$(node -e "const a=require('./data/ai-trends.json');const t=Date.parse(a.updatedAt||0);console.log(((Date.now()-t)/3600000).toFixed(1))")
+          echo "Models snapshot age: ${MODELS_AGE}h"
+          if node -e "process.exit(parseFloat(process.argv[1]) > 36 ? 0 : 1)" "$MODELS_AGE"; then
+            echo "Models are stale (> 36h) — dispatching models.yml"
+            gh workflow run models.yml --ref main
+          else
+            echo "Models are fresh — no dispatch needed"
           fi
