@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T16:41:51.760Z",
+  "updatedAt": "2026-12-07T21:43:56.533Z",
   "source": "artificialanalysis.ai",
   "total": 141,
   "models": [
@@ -3937,8 +3937,8 @@
     },
     {
       "slug": "minimax-m4",
-      "name": "MiniMax-M4",
-      "shortName": "MiniMax-M4",
+      "name": "MiniMax-M4 (Max)",
+      "shortName": "MiniMax-M4 (max)",
       "provider": "MiniMax",
       "intelligenceIndex": 46.6982704751241,
       "speed": null,
