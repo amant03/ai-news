@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-07T21:43:56.533Z",
+  "updatedAt": "2026-12-08T10:47:01.345Z",
   "source": "artificialanalysis.ai",
-  "total": 141,
+  "total": 142,
   "models": [
     {
       "slug": "claude-opus-5",
@@ -3982,6 +3982,31 @@
         "omniscience": 17.2,
         "automationBench": 0.6937384086152067,
         "mmmuPro": 0.794219653179191
+      }
+    },
+    {
+      "slug": "ling-3-2-flash",
+      "name": "Ling 3.2 Flash",
+      "shortName": "Ling 3.2 Flash",
+      "provider": "InclusionAI",
+      "intelligenceIndex": 32.6594496648168,
+      "speed": null,
+      "costPerTask": 0.7627297922641226,
+      "verbosity": 177645507,
+      "latency": null,
+      "promptPrice": 0.075,
+      "completionPrice": 0.22,
+      "context": "1.0M",
+      "params": "560B",
+      "license": "Mit",
+      "released": "2026-12-05",
+      "family": "open-weights",
+      "isReasoning": true,
+      "inputModalities": "text, image, video",
+      "outputModalities": "text",
+      "evals": {
+        "omniscience": 8.166666666666666,
+        "automationBench": 0.6438027414631128
       }
     }
   ]
