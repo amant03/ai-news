@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-08T16:15:35.269Z",
+  "updatedAt": "2026-12-08T20:07:11.278Z",
   "source": "artificialanalysis.ai",
-  "total": 142,
+  "total": 143,
   "models": [
     {
       "slug": "claude-opus-5",
@@ -3302,7 +3302,7 @@
       "context": "1.0M",
       "released": "2026-11-09",
       "family": "closed",
-      "isReasoning": true,
+      "isReasoning": false,
       "inputModalities": "text, image",
       "outputModalities": "text",
       "evals": {
@@ -4007,6 +4007,29 @@
       "evals": {
         "omniscience": 8.166666666666666,
         "automationBench": 0.6438027414631128
+      }
+    },
+    {
+      "slug": "muse-ember-1-1",
+      "name": "Muse Ember 1.1 (Max)",
+      "shortName": "Muse Ember 1.1 (max)",
+      "provider": "Meta",
+      "intelligenceIndex": 40.76129367865,
+      "speed": null,
+      "costPerTask": 0.07727297309507805,
+      "verbosity": 126758994,
+      "latency": null,
+      "promptPrice": 0.07,
+      "completionPrice": 0.35,
+      "context": "1.0M",
+      "released": "2026-12-08",
+      "family": "closed",
+      "isReasoning": true,
+      "inputModalities": "text, image",
+      "outputModalities": "text",
+      "evals": {
+        "omniscience": 6.833333333333333,
+        "automationBench": 0.7159383396642525
       }
     }
   ]
