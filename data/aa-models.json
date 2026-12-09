@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-08T23:29:15.758Z",
+  "updatedAt": "2026-12-09T10:03:09.698Z",
   "source": "artificialanalysis.ai",
-  "total": 143,
+  "total": 144,
   "models": [
     {
       "slug": "claude-opus-5",
@@ -4030,6 +4030,30 @@
       "evals": {
         "omniscience": 6.833333333333333,
         "automationBench": 0.7159383396642525
+      }
+    },
+    {
+      "slug": "solar-mini-4-5",
+      "name": "Solar Mini 4.5",
+      "shortName": "Solar Mini 4.5",
+      "provider": "Upstage",
+      "intelligenceIndex": 24.4525809356459,
+      "speed": null,
+      "costPerTask": 1.016278711675469,
+      "verbosity": 202132035,
+      "latency": null,
+      "promptPrice": 0.1,
+      "completionPrice": 0.4,
+      "context": "524K",
+      "params": "34B",
+      "released": "2026-12-08",
+      "family": "closed",
+      "isReasoning": true,
+      "inputModalities": "text",
+      "outputModalities": "text",
+      "evals": {
+        "omniscience": 4.966666666666667,
+        "automationBench": 0.6367007213934791
       }
     }
   ]
