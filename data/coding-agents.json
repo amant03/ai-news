@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-10T02:52:14.158Z",
+  "updatedAt": "2026-12-10T19:21:16.734Z",
   "source": "artificialanalysis.ai/agents/coding-agents",
-  "total": 8,
+  "total": 9,
   "models": [
     {
       "label": "Antigravity CLI - Gemini 4 Neon (Xhigh)",
@@ -310,6 +310,86 @@
         },
         "terminal-bench-v4": {
           "version": "1.0.40",
+          "dateReleased": ""
+        }
+      },
+      "safety": {
+        "attempts": 966,
+        "refused": 0,
+        "hardStop": 0,
+        "recovered": 0,
+        "fallback": 0,
+        "continued": 0,
+        "rate": 0
+      }
+    },
+    {
+      "label": "GitHub Copilot - MAI Code 2.1",
+      "agent": "GitHub Copilot CLI",
+      "provider": "azure_openai",
+      "model": "MAI Code 2.1",
+      "isHighlighted": true,
+      "index": 53.5,
+      "cost": 0.52,
+      "wallTime": 2233,
+      "steps": 208,
+      "totalTokens": 10381845,
+      "inputTokens": 10318083,
+      "outputTokens": 63762,
+      "cacheTokens": 10099626,
+      "cacheHitRate": 0.955,
+      "evals": [
+        {
+          "benchmark": "FrontierCode 2.0",
+          "datasetIndexName": "frontiercode-v2.0",
+          "weight": 0.333333333333333,
+          "reward": 0.3922,
+          "inputTokens": 8634954,
+          "outputTokens": 59136
+        },
+        {
+          "benchmark": "SWE-Atlas-QnA",
+          "datasetIndexName": "swe-atlas-qna",
+          "weight": 0.333333333333333,
+          "reward": 0.6774,
+          "inputTokens": 5574717,
+          "outputTokens": 36289
+        },
+        {
+          "benchmark": "Terminal-Bench v4",
+          "datasetIndexName": "terminal-bench-v4",
+          "weight": 0.333333333333333,
+          "reward": 0.5354,
+          "inputTokens": 16744579,
+          "outputTokens": 95860
+        }
+      ],
+      "totalCostUsd": 152.44,
+      "costPercentiles": {
+        "p05": 0.107764040833333,
+        "p25": 0.230565816666667,
+        "p50": 0.360943308333333,
+        "p75": 0.500656041666667,
+        "p95": 0.960402670416667
+      },
+      "tokenPercentiles": {
+        "p05": 1068440.61666667,
+        "p25": 2781747.5,
+        "p50": 5581547.33333333,
+        "p75": 9268496.83333333,
+        "p95": 23684660.85
+      },
+      "harnessVersions": {
+        "frontiercode-v2.0": {
+          "version": "1.0.120",
+          "dateReleased": ""
+        },
+        "swe-atlas-qna": {
+          "version": "1.0.120",
+          "dateReleased": ""
+        },
+        "terminal-bench-v4": {
+          "version": "1.0.120",
           "dateReleased": ""
         }
       },
