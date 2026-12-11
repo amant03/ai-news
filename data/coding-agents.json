@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T19:29:50.737Z",
+  "updatedAt": "2026-12-11T10:03:05.835Z",
   "source": "artificialanalysis.ai/agents/coding-agents",
   "total": 9,
   "models": [
@@ -324,10 +324,10 @@
       }
     },
     {
-      "label": "GitHub Copilot - MAI Code 2.1",
+      "label": "GitHub Copilot - MAI Code 2.1 (Max)",
       "agent": "GitHub Copilot CLI",
       "provider": "azure_openai",
-      "model": "MAI Code 2.1",
+      "model": "MAI Code 2.1 (Max)",
       "isHighlighted": true,
       "index": 53.5,
       "cost": 0.52,
