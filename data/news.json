@@ -1,9 +1,41 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-11T10:03:04.333Z",
+    "lastUpdated": "2026-12-11T10:07:06.175Z",
     "count": 2500
   },
   "items": [
+    {
+      "source": "google-news",
+      "source_label": "PrimeXBT",
+      "source_type": "google",
+      "title": "Global bonds rally as AI funding scare hits tech stocks",
+      "summary": "Global bonds rally as AI funding scare hits tech stocks  PrimeXBT",
+      "content": "Global bonds rally as AI funding scare hits tech stocks  PrimeXBT",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOYUlxN2pfYjlMOHE1N1FCUFZwdVhENEx6MGtrcDlxSTlkNmxxV2JhNWlrNmRKZXlPR1NOZ0x1X2laN3c3V21KSV9RY3RSZGVoLUstOG9aZjJrYzZHNVN0eVA5clBFZ1hXdWtfVF93SmhJeUMwQ0JtRW93YVVfN1pMcVdfSFo0bEhhR0E?oc=5",
+      "author": "PrimeXBT",
+      "category": "product",
+      "published_at": "Fri, 11 Dec 2026 10:02:12 GMT",
+      "source_detail": "AI funding",
+      "domain": "business",
+      "id": 1796984416688,
+      "created_at": "2026-12-11T10:07:04.409Z"
+    },
+    {
+      "source": "google-news",
+      "source_label": "NPR",
+      "source_type": "google",
+      "title": "Trump administration turns to AI to screen civil rights complaints",
+      "summary": "Trump administration turns to AI to screen civil rights complaints  NPR",
+      "content": "Trump administration turns to AI to screen civil rights complaints  NPR",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMlRlR1RycnZoamhOWUZiOUZpbTR2aVRBT01uWjEyc1V2cGVQMDh2X0QtWGVGbU9pYmRQQnlibkdFTUpMSERSSTI3S0VaNzJmX0t5M1VMdUtZd2RjS3pYMUNlaHJGS0NzMmdzRkd3OVAzcDl1V2RQUENEeVZYX2tjNnJHMmpndTZlRDdfZnZPcHdKZFhnclE?oc=5",
+      "author": "NPR",
+      "category": "other",
+      "published_at": "Fri, 11 Dec 2026 10:00:00 GMT",
+      "source_detail": "artificial intelligence",
+      "domain": "general",
+      "id": 1796984281949,
+      "created_at": "2026-12-11T10:07:04.260Z"
+    },
     {
       "source": "google-news",
       "source_label": "Korea JoongAng Daily",
@@ -211,6 +243,22 @@
       "domain": "business",
       "id": 1796983739810,
       "created_at": "2026-12-11T10:02:56.543Z"
+    },
+    {
+      "source": "google-news",
+      "source_label": "Investing.com",
+      "source_type": "google",
+      "title": "European chip stocks slide as Fed hike fears and AI funding worries bite",
+      "summary": "European chip stocks slide as Fed hike fears and AI funding worries bite  Investing.com",
+      "content": "European chip stocks slide as Fed hike fears and AI funding worries bite  Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSm5QQ0wyMklsOGRVNnFzWGMzUkwzNDZ4VTFucFdsNWhBaTVhUDZtSDFGWU5hdHNTNjR5WVluSXhmQ3Y4cmpvVjh6UVhma25OcmI0MFZrTUNFTk0xVTFqUG1EWmhxM2dXa3RzWXlqdTNTbGJ6VzJKVXQxekxHT3hfZlhOZEJXdklFNWRlUTlGVm1uNGtyTFlTR1RPZm1XZHVCZnFyVDZwb0g3SHFUOWpac1pZb3A2ZDNENHJBVjVuX3Y0eTFoclVTeA?oc=5",
+      "author": "Investing.com",
+      "category": "product",
+      "published_at": "Fri, 11 Dec 2026 08:43:51 GMT",
+      "source_detail": "AI funding",
+      "domain": "business",
+      "id": 1796983878193,
+      "created_at": "2026-12-11T10:07:04.377Z"
     },
     {
       "source": "aim",
@@ -8097,6 +8145,22 @@
       "domain": "general",
       "id": 1796870723920,
       "created_at": "2026-12-10T02:34:00.529Z"
+    },
+    {
+      "source": "google-news",
+      "source_label": "The Indian Express",
+      "source_type": "google",
+      "title": "Google expands Gemini agent across Workspace globally, with more model choice",
+      "summary": "Google expands Gemini agent across Workspace globally, with more model choice  The Indian Express",
+      "content": "Google expands Gemini agent across Workspace globally, with more model choice  The Indian Express",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPa25IeEU0Y0hFcVotOHEwaFlJR3dUd1lFbXpNQ2llTk5zeVU3UnNab1dEdUlsc2pmYmlsbXVLN0dNQmFBdV9UMW9nN1U5ZWY0U2FONnE3MW9nT293Zkd0SW9vZi1uX0o3ZmU2cTFwcENPRk51N3ZiUndQaTlEZ21DendFb09pd3g2ck1TNjRzeDN6RUdnOWs5OTE2TTlPS2ZiRVZsRENDZ2UxeGVQLW9CdVlvWWF3b2FXdEIzTDRFUF9MalHSAcoBQVVfeXFMTUJCOWwySndfZEFGdnl0UlJTdU5WOUE3clg4Q3J6RXg2eEZieEREaEdINnJQTnYtTENsWFdnT3MySVZENnNWcS1kSFVFMEl5Z2xMdG5pWlVVWVotRW4wMWIweHhHV0g5ckhlRHUtTnhaWjdoaGw1bDdMOThDN3dqaXZURlREb2pQbmVVZnJBcWRURUY4TFNFaHdhRzFySHp4VmdfMUJBX2lEaFBIZlVUb3pwVWN3d19PZnBhdkFJb3N2bFRKdlY2YXN2dw?oc=5",
+      "author": "The Indian Express",
+      "category": "model",
+      "published_at": "Wed, 09 Dec 2026 14:30:38 GMT",
+      "source_detail": "\"large language model\"",
+      "domain": "tech",
+      "id": 1796983805123,
+      "created_at": "2026-12-11T10:07:04.343Z"
     },
     {
       "source": "the-verge",
@@ -42543,79 +42607,6 @@
       "domain": "research",
       "id": 1796140819847,
       "created_at": "2026-12-01T15:48:43.804Z"
-    },
-    {
-      "source": "huggingface",
-      "source_label": "Hugging Face",
-      "source_type": "rss",
-      "title": "State of Open Source on Hugging Face: Fall 2026",
-      "summary": "",
-      "content": "",
-      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
-      "author": "Hugging Face",
-      "category": "other",
-      "published_at": "Mon, 30 Nov 2026 22:15:02 GMT",
-      "image_url": "https://cdn-uploads.huggingface.co/production/uploads/62543749b777cd32720675c2/SnilgYSOf23n9dCGV1AqM.png",
-      "source_detail": "Hugging Face",
-      "domain": "general",
-      "id": 1796140947270,
-      "created_at": "2026-12-01T15:48:38.022Z"
-    },
-    {
-      "source": "arstechnica",
-      "source_label": "Ars Technica",
-      "source_type": "rss",
-      "title": "China’s new export rules may block US access to robotics hardware",
-      "summary": "US companies like Tesla still depend heavily on China’s robotics supply chain.",
-      "content": "US companies like Tesla still depend heavily on China’s robotics supply chain.",
-      "url": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
-      "author": "Ars Technica AI",
-      "category": "policy",
-      "published_at": "Mon, 30 Nov 2026 22:07:30 +0000",
-      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Tesla-Optimus-robot-conveyor-belt-1152x648.jpg",
-      "source_detail": "Ars Technica AI",
-      "domain": "general",
-      "id": 1796140902805,
-      "created_at": "2026-12-01T15:48:40.896Z"
-    },
-    {
-      "source": "google",
-      "source_label": "Demis Hassabis",
-      "source_type": "twitter",
-      "title": "Important statement from the PM. As AI progress accelerates, human oversight and dynamic safety & security standards are critical to manage potenti...",
-      "summary": "Important statement from the PM. As AI progress accelerates, human oversight and dynamic safety & security standards are critical to manage potential risks while unlocking AI’s incredible potential. Looking forward to working with governments to get this balance right.",
-      "content": "Important statement from the PM. As AI progress accelerates, human oversight and dynamic safety & security standards are critical to manage potential risks while unlocking AI’s incredible potential. Looking forward to working with governments to get this balance right.",
-      "url": "https://x.com/demishassabis/status/2127511081652568507",
-      "author": "Demis Hassabis",
-      "category": "safety",
-      "published_at": "2026-11-30T21:48:32.751Z",
-      "source_detail": "X · Founder",
-      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Adobe_Corporate_Logo.jpg/440px-Adobe_Corporate_Logo.jpg",
-      "tweet_metrics": {
-        "likeCount": 0,
-        "retweetCount": 0,
-        "replyCount": 0,
-        "viewCount": 0
-      },
-      "domain": "general",
-      "id": 1796140201286,
-      "created_at": "2026-12-01T15:48:52.967Z"
-    },
-    {
-      "source": "google-news",
-      "source_label": "Crypto Briefing",
-      "source_type": "google",
-      "title": "Anthropic pushes for AI regulation, and Cleo Capital’s Sarah Kunst calls it lobbying",
-      "summary": "Anthropic pushes for AI regulation, and Cleo Capital’s Sarah Kunst calls it lobbying  Crypto Briefing",
-      "content": "Anthropic pushes for AI regulation, and Cleo Capital’s Sarah Kunst calls it lobbying  Crypto Briefing",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5WUW42Q3pQYUZwMjR4M19vbmxIMG0zYnNKeFFCN1NtQTA1cUxNdFNLX1htVGpRRW54bmFzTVYzZ2FmT3JObUNtbzltV1JuLUwxTnRZSndQY2szVzUxNjZiUUppUlJMdUUxUzN3MzN0SXlTTkZIamZDLTRFRnJWUQ?oc=5",
-      "author": "Crypto Briefing",
-      "category": "policy",
-      "published_at": "Mon, 30 Nov 2026 21:25:20 GMT",
-      "source_detail": "AI regulation policy",
-      "domain": "general",
-      "id": 1796141053770,
-      "created_at": "2026-12-01T15:48:45.683Z"
     }
   ]
 }
