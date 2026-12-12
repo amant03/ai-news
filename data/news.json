@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-12T23:47:11.503Z",
+    "lastUpdated": "2026-12-12T23:57:36.554Z",
     "count": 2500
   },
   "items": [
@@ -98,6 +98,22 @@
       "domain": "tech",
       "id": 1797119374178,
       "created_at": "2026-12-12T23:47:07.687Z"
+    },
+    {
+      "source": "google-news",
+      "source_label": "Simply Wall St",
+      "source_type": "google",
+      "title": "3 Dividend Stocks With Strong Balance Sheets As AI Funding Gets Harder",
+      "summary": "3 Dividend Stocks With Strong Balance Sheets As AI Funding Gets Harder  Simply Wall St",
+      "content": "3 Dividend Stocks With Strong Balance Sheets As AI Funding Gets Harder  Simply Wall St",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOaFEtQ3F6SkhVdEZReS1VeFBWTkRDZTJFeWZRSXQzLUkzRU54ZXFpMG5CVHp6Y0lGdG9JbVI2dXlGdTEyeEVrMk5qdUZqTDJvWE1xOERYZjRScnFPTG41RHdYR3ZBVlJNOTNTVWhaVmpXaDFpX0tNR2xXcUk2Ti1uOENBSEFmeW0yZm4zYkFOTXpCY2laakxHT0NON05vOWFscmh1RmlYMnJ2dDhYaEp5WElmdm9VdUttOUVQaVZMLWN3WUxQb0MxWVZ1ZTBtSU9pV1pndG5CNW51Z9IB3wFBVV95cUxPUUF0SG5fSjhuampSUzlsTEl3U1hxZWFEQVY4ZzVOZllVN1VMOHVTV1ZLMWd1ZVJOa3VtQ1pqWnJTNnI3b3VZZEJoSkM0bGhXM0gxWmNvalkzMUNnYklXZTVLQWZqd1JYVnZUVkFfOW1mWFhzYWtwTjg4bmhkbEptRmc2VjY1aTVIUUhmSDNDVnVUQW9NVnBJNFpIcFNCLW12NHdXOGw0dFBhNTZwLWZBdi1UWVpibHpJSlRRVGZ1a3hFVFFnT3NHd3lyQ0hrdUJZMUV2Sl81clNqSjA1Q1dJ?oc=5",
+      "author": "Simply Wall St",
+      "category": "product",
+      "published_at": "Sat, 12 Dec 2026 21:10:28 GMT",
+      "source_detail": "AI funding",
+      "domain": "business",
+      "id": 1797119978153,
+      "created_at": "2026-12-12T23:57:34.663Z"
     },
     {
       "source": "techcrunch",
@@ -6400,6 +6416,22 @@
     },
     {
       "source": "google-news",
+      "source_label": "Campaign US",
+      "source_type": "google",
+      "title": "BBH USA puts horrifying AI chatbot advice into parents’ mouths in new PSA",
+      "summary": "BBH USA puts horrifying AI chatbot advice into parents’ mouths in new PSA  Campaign US",
+      "content": "BBH USA puts horrifying AI chatbot advice into parents’ mouths in new PSA  Campaign US",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOblNQaU5DWTlHeHlNQ3lJZGNiQ0l5M01hM1owQ2NBejNwUkliTm40S1VIOGhVa3RPQ1E5b1JFaGFBWVowWjdnRDJ6QWU4WllvUDV2MnFSR2F4VkQ0Y2ZjTTR5TDhpMmN3dlN0TEw3alBzaGJrUk1aLTV6Q3owVk83YmZyOXotYjhibXZDaV9DRU54OF85LTdYYlloWmRaRUlsUGZlcU5iMVRtNWtzMGc?oc=5",
+      "author": "Campaign US",
+      "category": "other",
+      "published_at": "Thu, 10 Dec 2026 18:13:05 GMT",
+      "source_detail": "AI regulation policy",
+      "domain": "general",
+      "id": 1797120046887,
+      "created_at": "2026-12-12T23:57:34.746Z"
+    },
+    {
+      "source": "google-news",
       "source_label": "Yale Journal on Regulation",
       "source_type": "google",
       "title": "Ad Law Reading Room: \"The Constitution of Artificial Intelligence,\" by Ramakrishnan and West",
@@ -6896,6 +6928,22 @@
       "domain": "general",
       "id": 1796984006403,
       "created_at": "2026-12-11T10:02:55.898Z"
+    },
+    {
+      "source": "google-news",
+      "source_label": "CNET",
+      "source_type": "google",
+      "title": "I’m Wearing Google’s Gemini Smart Glasses. A Solid Start, but I Was Expecting More",
+      "summary": "I’m Wearing Google’s Gemini Smart Glasses. A Solid Start, but I Was Expecting More  CNET",
+      "content": "I’m Wearing Google’s Gemini Smart Glasses. A Solid Start, but I Was Expecting More  CNET",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBiU2pVVlJVWUFuTk5KTlF2OWlVdHhZRGtCekxsenZ1WXRXRkJwX3oxbVBCdERHTFNYUElEUjJGblp3cGcyVWEybFRhQmt0a2dPY0p0VjExUnM3ekNVaE1MVVpRendvdWVJRFR4encwUElqQ1BSaG9zUHZ1OA?oc=5",
+      "author": "CNET",
+      "category": "model",
+      "published_at": "Thu, 10 Dec 2026 17:16:00 GMT",
+      "source_detail": "OpenAI OR Anthropic OR Google DeepMind OR Meta AI",
+      "domain": "tech",
+      "id": 1797120646089,
+      "created_at": "2026-12-12T23:57:34.797Z"
     },
     {
       "source": "amazon",
@@ -42596,57 +42644,6 @@
       "domain": "general",
       "id": 1796219909597,
       "created_at": "2026-12-02T13:46:58.263Z"
-    },
-    {
-      "source": "github",
-      "source_label": "GitHub",
-      "source_type": "github",
-      "title": "tankfnmb-droid/coregold-usdt-vcc-nvidia-nemotron-4-super-enterprise-ai-billing-guide",
-      "summary": "NVIDIA just unveiled Nemotron 4 Super to accelerate high-efficiency enterprise AI deployments—here is how builders and teams isolate cloud GPU budgets, streamline international SaaS checkouts, and manage multi-card spend with CoreGold.",
-      "content": "NVIDIA just unveiled Nemotron 4 Super to accelerate high-efficiency enterprise AI deployments—here is how builders and teams isolate cloud GPU budgets, streamline international SaaS checkouts, and manage multi-card spend with CoreGold.",
-      "url": "https://github.com/tankfnmb-droid/coregold-usdt-vcc-nvidia-nemotron-4-super-enterprise-ai-billing-guide",
-      "author": "tankfnmb-droid",
-      "category": "other",
-      "published_at": "2026-12-02T09:43:03Z",
-      "source_detail": "GitHub Trending",
-      "image_url": "https://avatars.githubusercontent.com/u/328985661?v=4",
-      "score": 19,
-      "num_comments": 0,
-      "domain": "tech",
-      "id": 1796321177109,
-      "created_at": "2026-12-03T18:01:52.753Z"
-    },
-    {
-      "source": "google-news",
-      "source_label": "AI Insider",
-      "source_type": "google",
-      "title": "Ace Waves Announces $10M in Funding to Expand AI Agents That Turn Customer Support Into Revenue",
-      "summary": "Ace Waves Announces $10M in Funding to Expand AI Agents That Turn Customer Support Into Revenue  AI Insider",
-      "content": "Ace Waves Announces $10M in Funding to Expand AI Agents That Turn Customer Support Into Revenue  AI Insider",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSVBxWU96QngyUl9QT2lzbV9VYkxCTmVyZmlubUxBT1dMRmlXZFRwZUZuQmw4S0VVWnlac05adjNsYUx0VlUzQ0N1Rnc1T2tMbWlBd20tZnpHTWdMeDQ1QUhhOWFsdF90NXNwMUZpaWpnT3ozclhHV2pPXzBjaHN5ODFfaV83SnhVcGxySHVfY0Fqb1g2LU15aEpzSHp3S053UDRQcmhNbWtZc3FLRm8ycDRpWEU1YkxwcTRHVmJKeU9rZE9EcjFSUmwwTEY?oc=5",
-      "author": "AI Insider",
-      "category": "product",
-      "published_at": "Wed, 02 Dec 2026 09:39:02 GMT",
-      "source_detail": "AI funding",
-      "domain": "business",
-      "id": 1796219403908,
-      "created_at": "2026-12-02T13:47:00.203Z"
-    },
-    {
-      "source": "google-news",
-      "source_label": "The Neuron",
-      "source_type": "google",
-      "title": "😺 Google's free AI predicts cell reactions",
-      "summary": "😺 Google's free AI predicts cell reactions  The Neuron",
-      "content": "😺 Google's free AI predicts cell reactions  The Neuron",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9vNnQ2N2tvQnBQZlFrTThiaGJOSXhqa2wzeUJheHQtS1NBZFpWQXlWQnhWRk5BVkJ4LTM2Y1ZSc0ZRblR2dFdxbUhUOTZHTWF5cllpMWlabGdnaUdETUMweWJOQlJXQ3M4Uklmc2p5YzdsWk9iZ1h1SkR4ZDN4UQ?oc=5",
-      "author": "The Neuron",
-      "category": "other",
-      "published_at": "Wed, 02 Dec 2026 09:34:44 GMT",
-      "source_detail": "OpenAI OR Anthropic OR Google DeepMind OR Meta AI",
-      "domain": "general",
-      "id": 1796220214317,
-      "created_at": "2026-12-02T13:47:01.522Z"
     }
   ]
 }
