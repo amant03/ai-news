@@ -1,9 +1,42 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-12T05:19:55.634Z",
+    "lastUpdated": "2026-12-12T05:45:14.623Z",
     "count": 2500
   },
   "items": [
+    {
+      "source": "thenextweb",
+      "source_label": "The Next Web AI",
+      "source_type": "web",
+      "title": "Data and security",
+      "summary": "",
+      "content": "",
+      "url": "https://thenextweb.com/data-security",
+      "author": "The Next Web AI",
+      "category": "safety",
+      "published_at": "2026-12-12T05:44:50.267Z",
+      "source_detail": "The Next Web AI",
+      "domain": "general",
+      "id": 1797054880675,
+      "created_at": "2026-12-12T05:45:13.911Z"
+    },
+    {
+      "source": "aim",
+      "source_label": "Analytics India Magazine",
+      "source_type": "rss",
+      "title": "Pixxel Wants to Make 400 Satellites a Year. Bengaluru is Where It Starts",
+      "summary": "The proposed facility will have about 2,50,000 sq ft of built-up area, Ahmed confirms, out of which around 1,00,000 to 1,20,000 sq ft will house the clean room.",
+      "content": "The proposed facility will have about 2,50,000 sq ft of built-up area, Ahmed confirms, out of which around 1,00,000 to 1,20,000 sq ft will house the clean room.",
+      "url": "https://analyticsindiamag.com/deep-tech/pixxel-wants-to-make-400-satellites-a-year-bengaluru-is-where-it-starts",
+      "author": "AIM",
+      "category": "other",
+      "published_at": "Sat, 12 Dec 2026 05:30:00 GMT",
+      "image_url": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1796981967756-tx65jj.webp",
+      "source_detail": "AIM",
+      "domain": "general",
+      "id": 1797055306174,
+      "created_at": "2026-12-12T05:45:11.699Z"
+    },
     {
       "source": "other",
       "source_label": "ScienceDaily AI",
@@ -213,6 +246,22 @@
       "domain": "research",
       "id": 1797053622680,
       "created_at": "2026-12-12T05:19:46.319Z"
+    },
+    {
+      "source": "google-news",
+      "source_label": "University of Cincinnati",
+      "source_type": "google",
+      "title": "UC alum's take on AI in the workplace",
+      "summary": "UC alum's take on AI in the workplace  University of Cincinnati",
+      "content": "UC alum's take on AI in the workplace  University of Cincinnati",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1HbDl6ZUNKdk1uY0pFeFNWdEk4RU5KazlYclRfeXIzYmZfdk1YN2piNXFFMkN6UlQ0ZElkNmlxUHptbEd5QlJxZ3pmR3RWZkF5ZjJUM0VRcFN6UzMzYmZyUDF1ODI0QQ?oc=5",
+      "author": "University of Cincinnati",
+      "category": "other",
+      "published_at": "Sat, 12 Dec 2026 00:37:28 GMT",
+      "source_detail": "artificial intelligence",
+      "domain": "general",
+      "id": 1797054910918,
+      "created_at": "2026-12-12T05:45:12.399Z"
     },
     {
       "source": "google-news",
@@ -590,6 +639,22 @@
       "created_at": "2026-12-12T05:19:55.111Z"
     },
     {
+      "source": "google-news",
+      "source_label": "SC Media",
+      "source_type": "google",
+      "title": "Market volatility and regulatory scrutiny impact artificial intelligence sector",
+      "summary": "Market volatility and regulatory scrutiny impact artificial intelligence sector  SC Media",
+      "content": "Market volatility and regulatory scrutiny impact artificial intelligence sector  SC Media",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUm5aVU9uMGY2YU1VR3BRU1VDMjlNZ2h5X245SFg0bERSaWRTM1NFOExJMGtfYW9QY19LbEV5dUo1YUN6Wm1PcmhJcy1FaFRNa2NYLWc1Q1hmOXVfMDBtUnZZUXZySTNSVU9JOXZTbDYzT1IwQngzWHRqX2t3OG8wZWZRTnlJS2J1QkQyRDJIb29XTFB1eTh3M0pkSHRsaVdjeEUxT1AyU05sNFVZR1E?oc=5",
+      "author": "SC Media",
+      "category": "other",
+      "published_at": "Fri, 11 Dec 2026 23:19:10 GMT",
+      "source_detail": "artificial intelligence",
+      "domain": "general",
+      "id": 1797055246186,
+      "created_at": "2026-12-12T05:45:12.366Z"
+    },
+    {
       "source": "the-verge",
       "source_label": "The Verge",
       "source_type": "rss",
@@ -756,6 +821,22 @@
       "domain": "tech",
       "id": 1797053701766,
       "created_at": "2026-12-12T05:19:49.734Z"
+    },
+    {
+      "source": "the-register",
+      "source_label": "The Register AI",
+      "source_type": "web",
+      "title": "VMware Explore 2026",
+      "summary": "",
+      "content": "",
+      "url": "https://www.theregister.com/special_features/vmware_explore_2026",
+      "author": "The Register AI",
+      "category": "other",
+      "published_at": "2026-12-11T21:56:04.000Z",
+      "source_detail": "The Register AI",
+      "domain": "general",
+      "id": 1797054793584,
+      "created_at": "2026-12-12T05:45:14.101Z"
     },
     {
       "source": "google-news",
@@ -42586,95 +42667,6 @@
       "domain": "tech",
       "id": 1796219695412,
       "created_at": "2026-12-02T13:46:59.201Z"
-    },
-    {
-      "source": "the-verge",
-      "source_label": "The Verge",
-      "source_type": "rss",
-      "title": "Anthropic seemed poised to end privacy — then its research dropped",
-      "summary": "For days, the AI world's rumor mill has been running rampant - not about alleged Chinese spies or massive IPOs, but the end of internet encryption as we know it. High-profile commentators feared an internal Anthropic AI model had cracked 2048-bit RSA, an encryption standard vital to internet platfor",
-      "content": "For days, the AI world's rumor mill has been running rampant - not about alleged Chinese spies or massive IPOs, but the end of internet encryption as we know it. High-profile commentators feared an internal Anthropic AI model had cracked 2048-bit RSA, an encryption standard vital to internet platforms, financial infrastructure, and cryptocurrency.\nWith the release of new research, however, Anthropic says the standard underpinning the internet as we know it is safe for now. Instead, internal AI models have flagged a gap in the armor of post-quantum computing, a system scientists had thought was ultra-durable. That's not exactly a good result …\nRead the full story at The Verge.",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
-      "author": "The Verge AI",
-      "category": "model",
-      "published_at": "2026-12-01T21:07:43.000Z",
-      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS505_QUANTUM_COMPUTING_A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "source_detail": "The Verge AI",
-      "domain": "research",
-      "id": 1796219475327,
-      "created_at": "2026-12-02T13:46:56.639Z"
-    },
-    {
-      "source": "google-news",
-      "source_label": "Reuters",
-      "source_type": "google",
-      "title": "Amazon unveils new open-weight AI model, faster chip at annual conference",
-      "summary": "Amazon unveils new open-weight AI model, faster chip at annual conference  Reuters",
-      "content": "Amazon unveils new open-weight AI model, faster chip at annual conference  Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSTA1VDkyWkIyNExZTjVoaGNHVWhuT2EzMUFfdU1ybHFiU19tNEltR1p4MG45RW5oU1VoSFlaSDFOTzZhVE5xTXEtbE0tek9QSFFuUlF0XzN4N1FIV2VSZEstUVJUa2RFN201aE1hT0RZa0FBN1lJRHlJNFZfaDBaVEIxSXFuOWE1cGtESTVvdlByWjVYMnFUX09ITWpDSTBIcXBLZmdjTlE5NlA0aDRidXNxTS03blhTajYtUkpDNm5HWWtUNHdMUjB3?oc=5",
-      "author": "Reuters",
-      "category": "model",
-      "published_at": "Tue, 01 Dec 2026 21:01:31 GMT",
-      "source_detail": "AI model release",
-      "domain": "tech",
-      "id": 1796219904684,
-      "created_at": "2026-12-02T13:47:00.629Z"
-    },
-    {
-      "source": "google-news",
-      "source_label": "WORLD News Group",
-      "source_type": "google",
-      "title": "Anthropic pauses widespread release of new advanced AI models",
-      "summary": "Anthropic pauses widespread release of new advanced AI models  WORLD News Group",
-      "content": "Anthropic pauses widespread release of new advanced AI models  WORLD News Group",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUmZ4YlhCN0tMdk1fSkx5NGowNzQxN08ya3JHTFN6ZjZZTnc3NjNYdmg1dFFjbl9UYnFtZU94dFVXRXQtTkFQSTJSLXJyNjZWdUpLUTNWMF9WamgzZjdQY0NuTk5ZQkdxYmpjZmFNRl9ISzdJN1VaQkZsR0FRV2VzbFFXZHlfVGxndHZUSHBFSWdkT3R4N0E?oc=5",
-      "author": "WORLD News Group",
-      "category": "model",
-      "published_at": "Tue, 01 Dec 2026 20:53:00 GMT",
-      "source_detail": "AI model release",
-      "domain": "tech",
-      "id": 1796219595048,
-      "created_at": "2026-12-02T13:47:00.696Z"
-    },
-    {
-      "source": "techcrunch",
-      "source_label": "TechCrunch",
-      "source_type": "rss",
-      "title": "There’s a lot of open-source robotics data all of a sudden",
-      "summary": "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots.",
-      "content": "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots.",
-      "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
-      "author": "TechCrunch AI",
-      "category": "other",
-      "published_at": "Tue, 01 Dec 2026 20:50:04 +0000",
-      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/HuggingFace_logo_%28modified%29.svg/440px-HuggingFace_logo_%28modified%29.svg.png",
-      "source_detail": "TechCrunch AI",
-      "domain": "general",
-      "id": 1796219602846,
-      "created_at": "2026-12-02T13:46:56.376Z"
-    },
-    {
-      "source": "google",
-      "source_label": "Demis Hassabis",
-      "source_type": "twitter",
-      "title": "CellGemma is already accelerating cancer therapy research - identifying drugs that make resistant tumor cells responsive to CAR-T immunotherapy. To...",
-      "summary": "CellGemma is already accelerating cancer therapy research - identifying drugs that make resistant tumor cells responsive to CAR-T immunotherapy. Today we’re releasing it to the research community under an open Apache license. Excited to see the other breakthroughs it enables!",
-      "content": "CellGemma is already accelerating cancer therapy research - identifying drugs that make resistant tumor cells responsive to CAR-T immunotherapy. Today we’re releasing it to the research community under an open Apache license. Excited to see the other breakthroughs it enables!",
-      "url": "https://x.com/demishassabis/status/2127850794989109276",
-      "author": "Demis Hassabis",
-      "category": "research",
-      "published_at": "2026-12-01T20:46:49.670Z",
-      "source_detail": "X · Founder",
-      "image_url": "https://pbs.twimg.com/profile_images/2038662245631320064/uWfEb6yw_normal.png",
-      "tweet_metrics": {
-        "likeCount": 0,
-        "retweetCount": 0,
-        "replyCount": 0,
-        "viewCount": 0
-      },
-      "domain": "research",
-      "id": 1796219673986,
-      "created_at": "2026-12-02T13:47:04.838Z"
     }
   ]
 }
