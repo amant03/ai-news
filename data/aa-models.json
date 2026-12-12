@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-11T21:45:10.394Z",
+  "updatedAt": "2026-12-12T05:19:55.971Z",
   "source": "artificialanalysis.ai",
-  "total": 144,
+  "total": 145,
   "models": [
     {
       "slug": "claude-opus-5",
@@ -1499,7 +1499,7 @@
       "provider": "SpaceXAI",
       "intelligenceIndex": 35.3663261006589,
       "speed": 75.5564472289052,
-      "costPerTask": 7.771539401587139,
+      "costPerTask": 12.425368954933209,
       "verbosity": 148000081,
       "latency": 102.5560978575,
       "promptPrice": 2,
@@ -1621,7 +1621,7 @@
       "provider": "OpenAI",
       "intelligenceIndex": 27.8552004938153,
       "speed": 113.818440570855,
-      "costPerTask": 0.15195575732105837,
+      "costPerTask": 0.20377026395429326,
       "verbosity": 109588316,
       "latency": 121.694076247,
       "promptPrice": 0.1,
@@ -2737,7 +2737,7 @@
       "provider": "Anthropic",
       "intelligenceIndex": 36.5350486385192,
       "speed": 235.379056046412,
-      "costPerTask": 0.41100741536816304,
+      "costPerTask": 1.8651879055577645,
       "verbosity": 297721915,
       "latency": 279.0136554965,
       "promptPrice": 0.1,
@@ -3402,7 +3402,7 @@
       "context": "1M",
       "released": "2026-11-17",
       "family": "closed",
-      "isReasoning": true,
+      "isReasoning": false,
       "inputModalities": "text, image",
       "outputModalities": "text",
       "evals": {
@@ -4054,6 +4054,30 @@
       "evals": {
         "omniscience": 4.966666666666667,
         "automationBench": 0.6367007213934791
+      }
+    },
+    {
+      "slug": "gpt-6-3-astra",
+      "name": "GPT-6.3 Astra (Max)",
+      "shortName": "GPT-6.3 Astra (max)",
+      "provider": "OpenAI",
+      "intelligenceIndex": 64.0301395661311,
+      "speed": null,
+      "costPerTask": 6.130935592778814,
+      "verbosity": 64867983,
+      "latency": null,
+      "promptPrice": 8,
+      "completionPrice": 40,
+      "context": "1M",
+      "released": "2026-12-11",
+      "family": "closed",
+      "isReasoning": true,
+      "inputModalities": "text, image, speech, video",
+      "outputModalities": "text",
+      "evals": {
+        "omniscience": 43.2,
+        "automationBench": 0.7616766210177293,
+        "mmmuPro": 0.884971098265896
       }
     }
   ]
