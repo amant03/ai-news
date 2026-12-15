@@ -1,7 +1,8 @@
 #!/usr/bin/env node
 /**
- * Staleness alert: opens/closes a GitHub issue (which emails the repo owner)
- * when AI Pulse's data stops moving.
+ * Staleness watchdog: dispatches the refresh workflows when they are due,
+ * and opens/closes a GitHub issue (which emails the repo owner) when AI
+ * Pulse's data stops moving.
  *
  * Runs hourly from .github/workflows/data-alert.yml with no install step, so
  * it keeps working even if package-lock/dependencies break.
@@ -15,7 +16,7 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import { spawnSync } from 'node:child_process';
-import { evaluateFreshness, formatAge, NEWS_MAX_HOURS, MODELS_MAX_HOURS } from '../lib/freshness.mjs';
+import { evaluateFreshness, formatAge, planDispatches, NEWS_MAX_HOURS, MODELS_MAX_HOURS } from '../lib/freshness.mjs';
 
 const ACT = process.argv.includes('--act');
 const FORCE_STALE = process.argv.includes('--force-stale');
@@ -107,8 +108,10 @@ Newest news item: **${formatAge(report.newestItemAgeH)}** old.${report.forced ? 
 4. **Vercel deployments** — https://vercel.com/dashboard
 
 ### Auto-recovery already attempted
-The 4-hour health check re-dispatches \`agent.yml\` (news >${NEWS_MAX_HOURS}h) and
-\`models.yml\` (>${MODELS_MAX_HOURS}h). If this issue is still open, those runs are failing.
+This watchdog dispatches \`agent.yml\` / \`models.yml\` itself (and the 4-hour
+health check re-dispatches them too, news >${NEWS_MAX_HOURS}h, models >${MODELS_MAX_HOURS}h).
+If this issue is still open, those runs are failing or GitHub is dropping
+their schedule slots faster than the dispatches can land.
 
 This issue closes itself as soon as the data is fresh again.
 `;
@@ -120,7 +123,8 @@ const models = readJson('data/ai-trends.json') || {};
 const live = await probeLive();
 
 const report = evaluateFreshness({
-  statusLastRun: status.lastRun || status.lastSuccess,
+  // Prefer lastSuccess: a failed run bumps lastRun and must not mask staleness.
+  statusLastRun: status.lastSuccess || status.lastRun,
   newestItem: newestPublishedAt(news),
   modelsUpdatedAt: models.updatedAt,
   liveLastUpdated: live.lastUpdated,
@@ -144,6 +148,18 @@ if (!ACT) process.exit(0);
 if (!process.env.GH_TOKEN && !process.env.GITHUB_TOKEN) {
   console.error('[stale-alert] --act requires GH_TOKEN/GITHUB_TOKEN');
   process.exit(1);
+}
+
+// Heal first, notify second: dispatch any refresh workflow that is due.
+// workflow_dispatch via GITHUB_TOKEN does trigger runs, so this watchdog is
+// an independent clock from the (droppable) schedule events themselves.
+for (const workflow of planDispatches(report)) {
+  try {
+    gh(['workflow', 'run', workflow, '--repo', REPO, '--ref', 'main']);
+    console.log(`[stale-alert] dispatched ${workflow}`);
+  } catch (error) {
+    console.error(`[stale-alert] dispatch ${workflow} failed: ${error.message}`);
+  }
 }
 
 const open = openAlerts().filter(issue => issue.title === TITLE);

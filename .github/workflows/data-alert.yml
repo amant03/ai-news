@@ -1,9 +1,10 @@
 name: Data Staleness Alert
 
-# Hourly watchdog: if AI Pulse stops updating for more than 8 hours, open a
-# GitHub issue assigned to the repo owner. GitHub emails issue notifications,
-# so it reaches the owner as soon as the next hourly check runs, and the issue
-# closes itself when data is fresh again.
+# Hourly watchdog: if a refresh is due (news > 3h, models > 24h), dispatch
+# the refresh workflow itself — recovery must not depend on another schedule
+# slot surviving. If data is stale for more than 8 hours, also open a GitHub
+# issue assigned to the repo owner (GitHub emails issue notifications), and
+# the issue closes itself when data is fresh again.
 #
 # Dependency-free on purpose: checkout + Node only, so a broken lockfile or
 # npm outage cannot take the alerting down with it.
@@ -29,6 +30,7 @@ jobs:
     permissions:
       contents: read
       issues: write
+      actions: write # dispatch agent.yml / models.yml when a refresh is due
     steps:
       - uses: actions/checkout@v4
 

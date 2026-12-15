@@ -3,8 +3,12 @@ import {
   evaluateFreshness,
   hoursSince,
   formatAge,
+  isRefreshDue,
+  planDispatches,
   NEWS_MAX_HOURS,
   MODELS_MAX_HOURS,
+  NEWS_REFRESH_DUE_HOURS,
+  MODELS_REFRESH_DUE_HOURS,
 } from '@/lib/freshness.mjs';
 
 const NOW = Date.parse('2026-12-06T12:00:00Z');
@@ -81,5 +85,80 @@ describe('evaluateFreshness', () => {
     expect(r.stale).toBe(true);
     expect(r.forced).toBe(true);
     expect(r.reasons).toEqual([]);
+  });
+});
+
+describe('isRefreshDue', () => {
+  it('is not due within the refresh window', () => {
+    expect(NEWS_REFRESH_DUE_HOURS).toBe(3);
+    expect(isRefreshDue(hoursAgo(1), NOW)).toBe(false);
+    expect(isRefreshDue(hoursAgo(2.9), NOW)).toBe(false);
+  });
+
+  it('is due after the refresh window', () => {
+    expect(isRefreshDue(hoursAgo(3.1), NOW)).toBe(true);
+    expect(isRefreshDue(hoursAgo(12), NOW)).toBe(true);
+  });
+
+  it('is due when the timestamp is missing or invalid (safe direction)', () => {
+    expect(isRefreshDue(undefined, NOW)).toBe(true);
+    expect(isRefreshDue('not-a-date', NOW)).toBe(true);
+    expect(isRefreshDue(null, NOW)).toBe(true);
+  });
+
+  it('is not due for a future timestamp (clock skew)', () => {
+    expect(isRefreshDue(hoursAgo(-1), NOW)).toBe(false);
+  });
+
+  it('honours a custom window', () => {
+    expect(isRefreshDue(hoursAgo(5), NOW, 8)).toBe(false);
+    expect(isRefreshDue(hoursAgo(9), NOW, 8)).toBe(true);
+  });
+});
+
+describe('planDispatches', () => {
+  const base = {
+    now: NOW,
+    statusLastRun: hoursAgo(1),
+    newestItem: hoursAgo(1),
+    modelsUpdatedAt: hoursAgo(2),
+    liveLastUpdated: hoursAgo(1),
+  };
+
+  it('dispatches nothing when data is fresh', () => {
+    expect(planDispatches(evaluateFreshness(base))).toEqual([]);
+  });
+
+  it('dispatches the news agent once a refresh is due, before the 8h alert threshold', () => {
+    const r = evaluateFreshness({ ...base, statusLastRun: hoursAgo(4) });
+    expect(r.stale).toBe(false); // below alert threshold, but a refresh is due
+    expect(planDispatches(r)).toEqual(['agent.yml']);
+  });
+
+  it('dispatches the models workflow when models are past their threshold', () => {
+    const r = evaluateFreshness({ ...base, modelsUpdatedAt: hoursAgo(40) });
+    expect(planDispatches(r)).toEqual(['models.yml']);
+  });
+
+  it('dispatches models at the 24h due window, before the 36h alert threshold', () => {
+    expect(MODELS_REFRESH_DUE_HOURS).toBe(24);
+    const r = evaluateFreshness({ ...base, modelsUpdatedAt: hoursAgo(25) });
+    expect(r.stale).toBe(false);
+    expect(planDispatches(r)).toEqual(['models.yml']);
+  });
+
+  it('dispatches the agent when the live site is stale even if the pipeline just ran', () => {
+    const r = evaluateFreshness({ ...base, liveLastUpdated: hoursAgo(9) });
+    expect(planDispatches(r)).toEqual(['agent.yml']);
+  });
+
+  it('dispatches both when both are stale', () => {
+    const r = evaluateFreshness({ ...base, statusLastRun: hoursAgo(30), modelsUpdatedAt: hoursAgo(40) });
+    expect(planDispatches(r)).toEqual(['agent.yml', 'models.yml']);
+  });
+
+  it('dispatches nothing for a forced test alert', () => {
+    const r = evaluateFreshness({ ...base, forceStale: true });
+    expect(planDispatches(r)).toEqual([]);
   });
 });

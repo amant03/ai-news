@@ -1,21 +1,35 @@
 name: AI News Agent
 
-# Free-tier news refresh on GitHub Actions (private repo: 2,000 min/month).
-# A slim run is ~2–4 min × 6/day ≈ 500 min/month — well under the free cap.
-# Vercel Hobby cron cannot run every 4h (daily only); this workflow is the 4h clock.
+# Free-tier news refresh on GitHub Actions.
+# Vercel Hobby cron cannot run every 4h (daily only); this workflow is the clock.
+#
+# GitHub schedule events are best-effort: since May 2026 they are delayed by
+# hours or dropped outright, worst at the top of the hour. A 4-hourly cron at
+# minute 0 therefore left the site 12h+ stale whenever slots were dropped.
+# Defence: hourly slots at minute 17, each gated on data age — a slot that
+# finds fresh data (< 3h, see lib/freshness.mjs NEWS_REFRESH_DUE_HOURS) exits
+# in seconds without checkout/install, so hourly checking costs ~nothing on
+# this public repo while making a dropped slot survivable. The gate applies
+# to schedule slots and automated dispatches (watchdog / health check) alike;
+# only push runs and manual dispatches with force=true bypass it.
 #
 # Intentionally skips the heavy models/AA/T2I crawls (those used to fail after
 # the agent and skip the news commit). A slim OpenRouter-only model catalog is
 # still written every run (data/models-slim.json) so new model releases surface.
 on:
   schedule:
-    - cron: "0 */4 * * *"
+    - cron: "17 * * * *"
   workflow_dispatch:
     inputs:
       sources:
         description: "Comma-separated source keys (rss,google-news,hackernews,reddit,arxiv,youtube,github,web,twitter). Leave empty for all."
         required: false
         type: string
+      force:
+        description: "Run even when data is fresh (bypass the freshness gate)"
+        required: false
+        type: boolean
+        default: false
   # An extra run when scraper/agent code changes, so a push can prove the job is green.
   push:
     branches: [main]
@@ -37,21 +51,47 @@ jobs:
     permissions:
       contents: write
     steps:
+      # Freshness gate (no checkout): read the committed status via the raw
+      # URL and compare against the 3h refresh-due window mirrored in
+      # lib/freshness.mjs (NEWS_REFRESH_DUE_HOURS), keyed on lastSuccess so
+      # a failed run cannot mask staleness. Any lookup failure leaves `due`
+      # unset, which downstream steps treat as due — running is safe.
+      - name: Check data freshness (gate)
+        id: gate
+        # A gate failure must not silently skip the agent: downstream steps
+        # run unless this step explicitly reports due=false.
+        continue-on-error: true
+        run: |
+          LAST_RUN=$(curl -fsSL --max-time 15 "https://raw.githubusercontent.com/${{ github.repository }}/${{ github.ref_name }}/data/status.json" | jq -r '.lastSuccess // .lastRun // empty' || true)
+          LAST_EPOCH=$(date -u -d "$LAST_RUN" +%s 2>/dev/null || echo 0)
+          AGE=$(( $(date -u +%s) - LAST_EPOCH ))
+          echo "lastSuccess=${LAST_RUN:-unknown} age=${AGE}s (due after 10800s)"
+          if [ "$AGE" -gt 10800 ]; then
+            echo "due=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "due=false" >> "$GITHUB_OUTPUT"
+            echo "Data is fresh — skipping this slot."
+          fi
+
       - name: Checkout
+        if: steps.gate.outputs.due != 'false' || inputs.force == true || github.event_name == 'push'
         uses: actions/checkout@v4
         with:
           fetch-depth: 0
 
       - name: Setup Node
+        if: steps.gate.outputs.due != 'false' || inputs.force == true || github.event_name == 'push'
         uses: actions/setup-node@v4
         with:
           node-version: 20
           cache: npm
 
       - name: Install dependencies
+        if: steps.gate.outputs.due != 'false' || inputs.force == true || github.event_name == 'push'
         run: npm ci
 
       - name: Run news agent
+        if: steps.gate.outputs.due != 'false' || inputs.force == true || github.event_name == 'push'
         id: agent
         timeout-minutes: 18
         run: npx tsx lib/run-agent.ts --skip-models --skip-ollama ${{ github.event.inputs.sources && format('--sources {0}', github.event.inputs.sources) || '' }}
@@ -62,6 +102,7 @@ jobs:
           OLLAMA_URL: ""
 
       - name: Refresh coding-agents board
+        if: steps.gate.outputs.due != 'false' || inputs.force == true || github.event_name == 'push'
         timeout-minutes: 5
         continue-on-error: true
         run: npx tsx lib/run-coding-agents.ts
@@ -70,8 +111,10 @@ jobs:
       # so whatever a partial/failed run persisted is still worth shipping.
       # Without this, one timed-out run discards all fresh items and the site
       # goes stale until the next green run (the 6-8h gaps seen in Sep 2026).
+      # Skipped together with the agent when the gate found fresh data —
+      # committing anyway would rewrite status.json timestamps and fake freshness.
       - name: Commit news snapshot
-        if: always()
+        if: always() && (steps.gate.outputs.due != 'false' || inputs.force == true || github.event_name == 'push')
         run: |
           git config user.name "ai-news-bot"
           git config user.email "actions@users.noreply.github.com"

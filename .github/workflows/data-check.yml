@@ -6,10 +6,11 @@ name: Data Health Check
 # Self-healing: when the committed snapshot is older than 8h (a stopped or
 # badly delayed agent), this job re-dispatches agent.yml instead of only
 # emailing. That closes the "schedule silently stopped" failure mode; a red
-# run still notifies the repo owner.
+# run still notifies the repo owner. Minute 37 (not 0): GitHub drops/delays
+# top-of-hour schedule slots most.
 on:
   schedule:
-    - cron: "0 */4 * * *"
+    - cron: "37 */4 * * *"
   workflow_dispatch:
 
 concurrency:

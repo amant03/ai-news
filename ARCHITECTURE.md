@@ -95,15 +95,24 @@ The Sep–Dec 2026 outage was not one bug but three stacked:
 
 Recovery layers today:
 
-- **Normal:** the 4-hour agent commits data; the app reads it at request time.
+- **Normal:** the agent commits data on an ~4-hour cadence (hourly gated
+  slots, below); the app reads it at request time.
 - **Read failure:** the rebuild triggered by that same commit refreshes the bundle.
+- **Schedule slots dropped:** GitHub's `schedule` event is best-effort — since
+  May 2026 slots are delayed by hours or dropped entirely, worst at minute 0.
+  The agent therefore runs on hourly slots at minute 17 behind a freshness
+  gate: a slot that finds data < 3 h old exits in seconds, a stale one runs
+  the full agent. Dropped slots are survivable because the next delivered
+  slot (or any other workflow below) heals within the hour.
 - **Pipeline stopped:** the 4-hour health check re-dispatches `agent.yml` when
   the committed snapshot is older than 8 h, and still fails red (email) if the
   live site itself is stale.
-- **Notification:** an hourly watchdog (`.github/workflows/data-alert.yml`)
-  opens a GitHub issue assigned to the repo owner when news is > 8 h or models
-  are > 36 h stale, and closes it automatically on recovery. GitHub emails
-  issue notifications, so nobody has to watch a dashboard.
+- **Watchdog:** an hourly job (`.github/workflows/data-alert.yml`) dispatches
+  `agent.yml` / `models.yml` itself as soon as a refresh is due (news > 3 h,
+  models > 24 h) via `workflow_dispatch`, and opens a GitHub issue assigned
+  to the repo owner when news is > 8 h stale, closing it automatically on
+  recovery. GitHub emails issue notifications, so nobody has to watch a
+  dashboard.
 - **Observability:** `/api/status` exposes `lastRun`; the header shows
   "Synced Xh ago", so staleness is visible, not silent.
 

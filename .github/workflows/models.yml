@@ -6,7 +6,8 @@ name: Model Leaderboards
 # committed to data/*.json and shown on the leaderboard pages.
 on:
   schedule:
-    - cron: "0 5 * * *"
+    # Minute 7, not 0: GitHub drops/delays top-of-hour schedule slots most.
+    - cron: "7 5 * * *"
   workflow_dispatch:
 
 concurrency:
