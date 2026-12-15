@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T22:00:49.877Z",
+  "updatedAt": "2026-12-15T04:56:00.186Z",
   "source": "artificialanalysis.ai",
   "total": 145,
   "models": [
@@ -3873,7 +3873,7 @@
       "name": "Gemma 4 12B (Reasoning)",
       "shortName": "Gemma 4 12B",
       "provider": "Google",
-      "intelligenceIndex": null,
+      "intelligenceIndex": 3.43327730055662,
       "speed": null,
       "costPerTask": null,
       "verbosity": null,
