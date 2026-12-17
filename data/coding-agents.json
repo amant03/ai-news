@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T19:46:49.782Z",
+  "updatedAt": "2026-12-17T23:40:29.623Z",
   "source": "artificialanalysis.ai/agents/coding-agents",
   "total": 9,
   "models": [
@@ -637,71 +637,71 @@
     },
     {
       "label": "Mistral Vibe - Mistral 5 Flash (Max)",
-      "agent": "Mistral Vibe (r18, max)",
+      "agent": "Mistral Vibe",
       "provider": "mistral",
       "model": "Mistral 5 Flash (Max)",
       "isHighlighted": true,
-      "index": 42.8,
-      "cost": 0.69,
-      "wallTime": 2277,
-      "steps": 122,
-      "totalTokens": 17341527,
-      "inputTokens": 17164872,
-      "outputTokens": 176654,
-      "cacheTokens": 16933274,
-      "cacheHitRate": 0.982,
+      "index": 43.1,
+      "cost": 0.67,
+      "wallTime": 1815,
+      "steps": 111,
+      "totalTokens": 17374532,
+      "inputTokens": 17244458,
+      "outputTokens": 130074,
+      "cacheTokens": 16916858,
+      "cacheHitRate": 0.975,
       "evals": [
         {
           "benchmark": "FrontierCode 2.0",
           "datasetIndexName": "frontiercode-v2.0",
           "weight": 0.333333333333333,
-          "reward": 0.2014,
-          "inputTokens": 16900955,
-          "outputTokens": 115842
+          "reward": 0.2471,
+          "inputTokens": 17175766,
+          "outputTokens": 128139
         },
         {
           "benchmark": "SWE-Atlas-QnA",
           "datasetIndexName": "swe-atlas-qna",
           "weight": 0.333333333333333,
-          "reward": 0.5914,
-          "inputTokens": 6079701,
-          "outputTokens": 57911
+          "reward": 0.5753,
+          "inputTokens": 6082679,
+          "outputTokens": 62969
         },
         {
           "benchmark": "Terminal-Bench v4",
           "datasetIndexName": "terminal-bench-v4",
           "weight": 0.333333333333333,
-          "reward": 0.4899,
-          "inputTokens": 28513961,
-          "outputTokens": 356211
+          "reward": 0.4697,
+          "inputTokens": 28474928,
+          "outputTokens": 199116
         }
       ],
-      "totalCostUsd": 191.14,
+      "totalCostUsd": 190.7,
       "costPercentiles": {
-        "p05": 0.07930379662981736,
-        "p25": 0.18821593216408378,
-        "p50": 0.3454860394495003,
-        "p75": 0.6565480929556622,
-        "p95": 1.9675629625233697
+        "p05": 0.0871388494898493,
+        "p25": 0.20481876838249932,
+        "p50": 0.3515671808741674,
+        "p75": 0.6822470460243357,
+        "p95": 1.7559489211449557
       },
       "tokenPercentiles": {
-        "p05": 1733504.76666667,
-        "p25": 4505530.25,
-        "p50": 8428519.83333333,
-        "p75": 16735860.75,
-        "p95": 49867608.65
+        "p05": 1803591.9,
+        "p25": 4967057.41666667,
+        "p50": 8688706.33333333,
+        "p75": 17228374.75,
+        "p95": 47889656.1
       },
       "harnessVersions": {
         "frontiercode-v2.0": {
-          "version": "2.26.0-ml5-5-0-flash-max-r18",
+          "version": "2.26.0-ml5-5-0-flash-max-r13",
           "dateReleased": ""
         },
         "swe-atlas-qna": {
-          "version": "2.26.0-ml5-5-0-flash-max-r18",
+          "version": "2.26.0-ml5-5-0-flash-max-r13",
           "dateReleased": ""
         },
         "terminal-bench-v4": {
-          "version": "2.26.0-ml5-5-0-flash-max-r18",
+          "version": "2.26.0-ml5-5-0-flash-max-r13",
           "dateReleased": ""
         }
       },
