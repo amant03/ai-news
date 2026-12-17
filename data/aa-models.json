@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T18:58:47.800Z",
+  "updatedAt": "2026-12-17T00:58:52.910Z",
   "source": "artificialanalysis.ai",
   "total": 145,
   "models": [
@@ -517,7 +517,7 @@
       "slug": "glm-5-3",
       "name": "GLM-5.3 (Max)",
       "shortName": "GLM-5.3 (max)",
-      "provider": "Z AI",
+      "provider": "Z.ai",
       "intelligenceIndex": 31.5523717428719,
       "speed": 85.6607322184307,
       "costPerTask": 5.009264601719954,
@@ -688,7 +688,7 @@
       "slug": "glm-5-3-flash",
       "name": "GLM-5.3-Flash (Max)",
       "shortName": "GLM-5.3-Flash (max)",
-      "provider": "Z AI",
+      "provider": "Z.ai",
       "intelligenceIndex": 27.742995221489,
       "speed": 73.0108228419383,
       "costPerTask": 0.2835948232103717,
@@ -3964,7 +3964,7 @@
       "slug": "glm-5-4",
       "name": "GLM-5.4 (Max)",
       "shortName": "GLM-5.4 (max)",
-      "provider": "Z AI",
+      "provider": "Z.ai",
       "intelligenceIndex": 41.6819477980116,
       "speed": null,
       "costPerTask": 5.082486405093092,
