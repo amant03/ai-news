@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-17T15:07:52.190Z",
+  "updatedAt": "2026-12-17T19:46:48.857Z",
   "source": "artificialanalysis.ai",
-  "total": 145,
+  "total": 146,
   "models": [
     {
       "slug": "claude-opus-5",
@@ -2715,7 +2715,7 @@
       "license": "Mistral Ecosystem Open-Weight License",
       "released": "2026-10-29",
       "family": "open-weights",
-      "isReasoning": true,
+      "isReasoning": false,
       "inputModalities": "text, image",
       "outputModalities": "text",
       "evals": {
@@ -4078,6 +4078,32 @@
         "omniscience": 43.2,
         "automationBench": 0.7616766210177293,
         "mmmuPro": 0.884971098265896
+      }
+    },
+    {
+      "slug": "mistral-5-0-flash",
+      "name": "Mistral 5 Flash (Max)",
+      "shortName": "Mistral 5 Flash (max)",
+      "provider": "Mistral",
+      "intelligenceIndex": 40.3759719427351,
+      "speed": null,
+      "costPerTask": 0.8301968211003626,
+      "verbosity": 149302264,
+      "latency": null,
+      "promptPrice": 0.21,
+      "completionPrice": 0.6,
+      "context": "1M",
+      "params": "422B",
+      "license": "Mistral 5 Ecosystem Open Weight License",
+      "released": "2026-12-17",
+      "family": "open-weights",
+      "isReasoning": true,
+      "inputModalities": "text, image",
+      "outputModalities": "text",
+      "evals": {
+        "omniscience": 8.2,
+        "automationBench": 0.7141246919270471,
+        "mmmuPro": 0.816763005780347
       }
     }
   ]
