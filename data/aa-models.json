@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-18T18:10:06.168Z",
+  "updatedAt": "2026-12-18T22:01:37.669Z",
   "source": "artificialanalysis.ai",
-  "total": 147,
+  "total": 148,
   "models": [
     {
       "slug": "claude-opus-5",
@@ -833,7 +833,7 @@
       "name": "Muse Glimmer (High)",
       "shortName": "Muse Glimmer (high)",
       "provider": "Meta",
-      "intelligenceIndex": 6.31022664307401,
+      "intelligenceIndex": 6.06190459558912,
       "speed": 123.778967610241,
       "costPerTask": 0.05354887073483047,
       "verbosity": 58642969,
@@ -4087,8 +4087,8 @@
       "provider": "Mistral",
       "intelligenceIndex": 36.6653457101621,
       "speed": null,
-      "costPerTask": 0.9827401705819542,
-      "verbosity": 139364670,
+      "costPerTask": 0.9909434467208634,
+      "verbosity": 139951741,
       "latency": null,
       "promptPrice": 0.21,
       "completionPrice": 0.6,
@@ -4127,6 +4127,20 @@
       "evals": {
         "omniscience": 47.96666666666667
       }
+    },
+    {
+      "slug": "muse-glimmer-1-5",
+      "name": "Muse Glimmer 1.5 (Xhigh)",
+      "shortName": "Muse Glimmer 1.5 (xhigh)",
+      "provider": "Meta",
+      "intelligenceIndex": 30.9563487396769,
+      "speed": null,
+      "costPerTask": null,
+      "verbosity": null,
+      "latency": null,
+      "promptPrice": null,
+      "completionPrice": null,
+      "isReasoning": false
     }
   ]
 }
