@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T23:40:29.623Z",
+  "updatedAt": "2026-12-18T05:25:47.220Z",
   "source": "artificialanalysis.ai/agents/coding-agents",
   "total": 9,
   "models": [
@@ -176,8 +176,8 @@
       "totalTokens": 6577385,
       "inputTokens": 6540803,
       "outputTokens": 36582,
-      "cacheTokens": 1003956,
-      "cacheHitRate": 0.224,
+      "cacheTokens": 6351119,
+      "cacheHitRate": 0.971,
       "evals": [
         {
           "benchmark": "FrontierCode 2.0",
