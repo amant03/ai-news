@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-18T22:01:37.669Z",
+  "updatedAt": "2026-12-19T01:20:14.567Z",
   "source": "artificialanalysis.ai",
-  "total": 148,
+  "total": 149,
   "models": [
     {
       "slug": "claude-opus-5",
@@ -3464,7 +3464,7 @@
       "name": "ERNIE 5.5 Flash Preview",
       "shortName": "ERNIE 5.5 Flash Preview",
       "provider": "Baidu",
-      "intelligenceIndex": 31.2872256906399,
+      "intelligenceIndex": 28.9112183936716,
       "speed": null,
       "costPerTask": 1.1432145028859018,
       "verbosity": 140718271,
@@ -3476,7 +3476,7 @@
       "license": "Apache 2.0",
       "released": "2026-11-23",
       "family": "open-weights",
-      "isReasoning": true,
+      "isReasoning": false,
       "inputModalities": "text",
       "outputModalities": "text",
       "evals": {
@@ -4134,6 +4134,31 @@
       "shortName": "Muse Glimmer 1.5 (xhigh)",
       "provider": "Meta",
       "intelligenceIndex": 30.9563487396769,
+      "speed": null,
+      "costPerTask": null,
+      "verbosity": 84592997,
+      "latency": null,
+      "promptPrice": null,
+      "completionPrice": null,
+      "context": "1.0M",
+      "params": "30B",
+      "license": "Apache 2.0",
+      "released": "2026-12-18",
+      "family": "open-weights",
+      "isReasoning": true,
+      "inputModalities": "text, image, video",
+      "outputModalities": "text",
+      "evals": {
+        "omniscience": -5.933333333333334,
+        "mmmuPro": 0.802890173410405
+      }
+    },
+    {
+      "slug": "tencent-hy4-flash",
+      "name": "Tencent Hy4 Flash",
+      "shortName": "Tencent Hy4 Flash",
+      "provider": "Tencent",
+      "intelligenceIndex": 22.2505986690725,
       "speed": null,
       "costPerTask": null,
       "verbosity": null,
