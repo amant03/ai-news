@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T01:20:14.567Z",
+  "updatedAt": "2026-12-19T07:57:17.765Z",
   "source": "artificialanalysis.ai",
   "total": 149,
   "models": [
@@ -4165,7 +4165,9 @@
       "latency": null,
       "promptPrice": null,
       "completionPrice": null,
-      "isReasoning": false
+      "family": "closed",
+      "isReasoning": false,
+      "evals": {}
     }
   ]
 }
