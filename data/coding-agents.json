@@ -1,67 +1,75 @@
 {
-  "updatedAt": "2026-12-19T22:11:49.391Z",
+  "updatedAt": "2026-12-20T06:22:35.627Z",
   "source": "artificialanalysis.ai/agents/coding-agents",
   "total": 9,
   "models": [
     {
-      "label": "Muse Code - Muse Wonder Full (Max)",
-      "agent": "Muse Code",
-      "provider": "meta",
-      "model": "Muse Wonder Full (Max)",
+      "label": "Kimi Code CLI - Kimi K3.1 Pro",
+      "agent": "Kimi Code CLI",
+      "provider": "artificialanalysis",
+      "model": "Kimi K3.1 Pro",
       "isHighlighted": true,
-      "index": 54.5,
-      "cost": 0,
-      "wallTime": 2023,
-      "steps": 202,
-      "totalTokens": 15707547,
-      "inputTokens": 15619543,
-      "outputTokens": 88004,
-      "cacheTokens": 15241378,
-      "cacheHitRate": 0.963,
+      "index": 48.6,
+      "cost": 2.94,
+      "wallTime": 2509,
+      "steps": 185,
+      "totalTokens": 8893460,
+      "inputTokens": 8846013,
+      "outputTokens": 47447,
+      "cacheTokens": 8619521,
+      "cacheHitRate": 0.958,
       "evals": [
         {
           "benchmark": "FrontierCode 2.0",
           "datasetIndexName": "frontiercode-v2.0",
           "weight": 0.333333333333333,
-          "reward": 0.3502,
-          "inputTokens": 19139980,
-          "outputTokens": 78349
+          "reward": 0.2202,
+          "inputTokens": 8762597,
+          "outputTokens": 38601
         },
         {
           "benchmark": "SWE-Atlas-QnA",
           "datasetIndexName": "swe-atlas-qna",
           "weight": 0.333333333333333,
-          "reward": 0.6882,
-          "inputTokens": 6628007,
-          "outputTokens": 42390
+          "reward": 0.5672,
+          "inputTokens": 6183746,
+          "outputTokens": 35991
         },
         {
           "benchmark": "Terminal-Bench v4",
           "datasetIndexName": "terminal-bench-v4",
           "weight": 0.333333333333333,
-          "reward": 0.596,
-          "inputTokens": 21090643,
-          "outputTokens": 143272
+          "reward": 0.6717,
+          "inputTokens": 11591695,
+          "outputTokens": 67749
         }
       ],
+      "totalCostUsd": 896.91,
+      "costPercentiles": {
+        "p05": 0.6045192569784081,
+        "p25": 1.1365240223918023,
+        "p50": 1.9005676854936142,
+        "p75": 3.0760014752037796,
+        "p95": 6.7447312703170175
+      },
       "tokenPercentiles": {
-        "p05": 2574146.43333333,
-        "p25": 5666415.83333333,
-        "p50": 10842866.5,
-        "p75": 18277849.75,
-        "p95": 41482973.7666667
+        "p05": 1089218.1,
+        "p25": 2706223.41666667,
+        "p50": 5136263.83333333,
+        "p75": 8935151.83333333,
+        "p95": 22285523.7333333
       },
       "harnessVersions": {
         "frontiercode-v2.0": {
-          "version": "1.4.5-R5426.1",
+          "version": "2.5.1",
           "dateReleased": ""
         },
         "swe-atlas-qna": {
-          "version": "1.4.5-R5426.1",
+          "version": "2.5.1",
           "dateReleased": ""
         },
         "terminal-bench-v4": {
-          "version": "1.4.5-R5426.1",
+          "version": "2.5.1",
           "dateReleased": ""
         }
       },
@@ -156,72 +164,64 @@
       }
     },
     {
-      "label": "Kimi Code CLI - Kimi K3.1 Pro",
-      "agent": "Kimi Code CLI",
-      "provider": "artificialanalysis",
-      "model": "Kimi K3.1 Pro",
+      "label": "Muse Code - Muse Wonder Full (Max)",
+      "agent": "Muse Code",
+      "provider": "meta",
+      "model": "Muse Wonder Full (Max)",
       "isHighlighted": true,
-      "index": 48.6,
-      "cost": 2.94,
-      "wallTime": 2509,
-      "steps": 185,
-      "totalTokens": 8893460,
-      "inputTokens": 8846013,
-      "outputTokens": 47447,
-      "cacheTokens": 8619521,
-      "cacheHitRate": 0.958,
+      "index": 54.5,
+      "cost": 0,
+      "wallTime": 2023,
+      "steps": 202,
+      "totalTokens": 15707547,
+      "inputTokens": 15619543,
+      "outputTokens": 88004,
+      "cacheTokens": 15241378,
+      "cacheHitRate": 0.963,
       "evals": [
         {
           "benchmark": "FrontierCode 2.0",
           "datasetIndexName": "frontiercode-v2.0",
           "weight": 0.333333333333333,
-          "reward": 0.2202,
-          "inputTokens": 8762597,
-          "outputTokens": 38601
+          "reward": 0.3502,
+          "inputTokens": 19139980,
+          "outputTokens": 78349
         },
         {
           "benchmark": "SWE-Atlas-QnA",
           "datasetIndexName": "swe-atlas-qna",
           "weight": 0.333333333333333,
-          "reward": 0.5672,
-          "inputTokens": 6183746,
-          "outputTokens": 35991
+          "reward": 0.6882,
+          "inputTokens": 6628007,
+          "outputTokens": 42390
         },
         {
           "benchmark": "Terminal-Bench v4",
           "datasetIndexName": "terminal-bench-v4",
           "weight": 0.333333333333333,
-          "reward": 0.6717,
-          "inputTokens": 11591695,
-          "outputTokens": 67749
+          "reward": 0.596,
+          "inputTokens": 21090643,
+          "outputTokens": 143272
         }
       ],
-      "totalCostUsd": 896.91,
-      "costPercentiles": {
-        "p05": 0.6045192569784081,
-        "p25": 1.1365240223918023,
-        "p50": 1.9005676854936142,
-        "p75": 3.0760014752037796,
-        "p95": 6.7447312703170175
-      },
       "tokenPercentiles": {
-        "p05": 1089218.1,
-        "p25": 2706223.41666667,
-        "p50": 5136263.83333333,
-        "p75": 8935151.83333333,
-        "p95": 22285523.7333333
+        "p05": 2574146.43333333,
+        "p25": 5666415.83333333,
+        "p50": 10842866.5,
+        "p75": 18277849.75,
+        "p95": 41482973.7666667
       },
       "harnessVersions": {
         "frontiercode-v2.0": {
-          "version": "2.5.1",
+          "version": "1.4.5-R5426.1",
           "dateReleased": ""
         },
         "swe-atlas-qna": {
-          "version": "2.5.1",
+          "version": "1.4.5-R5426.1",
           "dateReleased": ""
         },
         "terminal-bench-v4": {
-          "version": "2.5.1",
+          "version": "1.4.5-R5426.1",
           "dateReleased": ""
         }
       },
