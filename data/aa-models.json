@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-21T18:11:58.728Z",
+  "updatedAt": "2026-12-22T01:28:17.700Z",
   "source": "artificialanalysis.ai",
-  "total": 149,
+  "total": 151,
   "models": [
     {
       "slug": "claude-opus-5",
@@ -1598,7 +1598,7 @@
       "context": "1M",
       "released": "2026-09-22",
       "family": "closed",
-      "isReasoning": true,
+      "isReasoning": false,
       "inputModalities": "text, image",
       "outputModalities": "text",
       "evals": {
@@ -2234,7 +2234,7 @@
       "context": "1M",
       "released": "2026-09-28",
       "family": "closed",
-      "isReasoning": true,
+      "isReasoning": false,
       "inputModalities": "text, image",
       "outputModalities": "text",
       "evals": {
@@ -2972,11 +2972,11 @@
       "provider": "Reflection",
       "intelligenceIndex": 15.3987763518086,
       "speed": 349.840652727659,
-      "costPerTask": 0.4061308234205052,
+      "costPerTask": 0.501297745044219,
       "verbosity": 44013844,
       "latency": 0.726311615,
-      "promptPrice": 0.4,
-      "completionPrice": 1.2,
+      "promptPrice": 0.35,
+      "completionPrice": 1.1,
       "context": "1.0M",
       "params": "501B",
       "license": "Apache 2.0",
@@ -4168,6 +4168,50 @@
       "family": "closed",
       "isReasoning": false,
       "evals": {}
+    },
+    {
+      "slug": "claude-sonnet-5-6",
+      "name": "Claude Sonnet 5.6 (Max, Default Fallback)",
+      "shortName": "Claude Sonnet 5.6 (max)",
+      "provider": "Anthropic",
+      "intelligenceIndex": 59.1400012794192,
+      "speed": null,
+      "costPerTask": 7.886194832494178,
+      "verbosity": 158474509,
+      "latency": null,
+      "promptPrice": 2,
+      "completionPrice": 10,
+      "context": "1M",
+      "released": "2026-12-21",
+      "family": "closed",
+      "isReasoning": true,
+      "inputModalities": "text, image",
+      "outputModalities": "text",
+      "evals": {
+        "omniscience": 61.766666666666666
+      }
+    },
+    {
+      "slug": "claude-opus-5-6",
+      "name": "Claude Opus 5.6 (Max, Default Fallback)",
+      "shortName": "Claude Opus 5.6 (max)",
+      "provider": "Anthropic",
+      "intelligenceIndex": 64.8220829086377,
+      "speed": null,
+      "costPerTask": 11.557824559869363,
+      "verbosity": 154181358,
+      "latency": null,
+      "promptPrice": 4,
+      "completionPrice": 20,
+      "context": "1M",
+      "released": "2026-12-21",
+      "family": "closed",
+      "isReasoning": true,
+      "inputModalities": "text, image",
+      "outputModalities": "text",
+      "evals": {
+        "omniscience": 68.83333333333333
+      }
     }
   ]
 }
