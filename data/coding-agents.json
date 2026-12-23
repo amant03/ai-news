@@ -1,8 +1,328 @@
 {
-  "updatedAt": "2026-12-23T17:20:00.517Z",
+  "updatedAt": "2026-12-23T22:58:45.519Z",
   "source": "artificialanalysis.ai/agents/coding-agents",
   "total": 9,
   "models": [
+    {
+      "label": "Antigravity CLI - Gemini 4 Neon (Xhigh)",
+      "agent": "Antigravity CLI",
+      "provider": "google",
+      "model": "Gemini 4 Neon (Xhigh)",
+      "isHighlighted": true,
+      "index": 58.8,
+      "cost": 6.86,
+      "wallTime": 1829,
+      "steps": 177,
+      "totalTokens": 13871537,
+      "inputTokens": 13746023,
+      "outputTokens": 125515,
+      "cacheTokens": 13266185,
+      "cacheHitRate": 0.953,
+      "evals": [
+        {
+          "benchmark": "FrontierCode 2.0",
+          "datasetIndexName": "frontiercode-v2.0",
+          "weight": 0.333333333333333,
+          "reward": 0.4303,
+          "inputTokens": 20342522,
+          "outputTokens": 130415
+        },
+        {
+          "benchmark": "SWE-Atlas-QnA",
+          "datasetIndexName": "swe-atlas-qna",
+          "weight": 0.333333333333333,
+          "reward": 0.6774,
+          "inputTokens": 9712973,
+          "outputTokens": 65722
+        },
+        {
+          "benchmark": "Terminal-Bench v4",
+          "datasetIndexName": "terminal-bench-v4",
+          "weight": 0.333333333333333,
+          "reward": 0.6566,
+          "inputTokens": 11182573,
+          "outputTokens": 180407
+        }
+      ],
+      "totalCostUsd": 2228.46,
+      "costPercentiles": {
+        "p05": 1.9736575605483306,
+        "p25": 3.5963390689858254,
+        "p50": 5.493677270994034,
+        "p75": 8.762926527534558,
+        "p95": 16.19905447126667
+      },
+      "tokenPercentiles": {
+        "p05": 2272707.88333333,
+        "p25": 5682498.83333333,
+        "p50": 10683322.6666667,
+        "p75": 19230656.3333333,
+        "p95": 39515077.4166666
+      },
+      "harnessVersions": {
+        "frontiercode-v2.0": {
+          "version": "1.5.8",
+          "dateReleased": ""
+        },
+        "swe-atlas-qna": {
+          "version": "1.5.8",
+          "dateReleased": ""
+        },
+        "terminal-bench-v4": {
+          "version": "1.5.8",
+          "dateReleased": ""
+        }
+      },
+      "safety": {
+        "attempts": 966,
+        "refused": 0,
+        "hardStop": 0,
+        "recovered": 0,
+        "fallback": 0,
+        "continued": 0,
+        "rate": 0
+      }
+    },
+    {
+      "label": "Codex - GPT-6.3 Astra (Max)",
+      "agent": "Codex",
+      "provider": "openai",
+      "model": "GPT-6.3 Astra (Max)",
+      "isHighlighted": true,
+      "index": 55.3,
+      "cost": 6.2,
+      "wallTime": 1360,
+      "steps": 90,
+      "totalTokens": 6577385,
+      "inputTokens": 6540803,
+      "outputTokens": 36582,
+      "cacheTokens": 6351119,
+      "cacheHitRate": 0.971,
+      "evals": [
+        {
+          "benchmark": "FrontierCode 2.0",
+          "datasetIndexName": "frontiercode-v2.0",
+          "weight": 0.333333333333333,
+          "reward": 0.4459,
+          "inputTokens": 9209127,
+          "outputTokens": 43369
+        },
+        {
+          "benchmark": "SWE-Atlas-QnA",
+          "datasetIndexName": "swe-atlas-qna",
+          "weight": 0.333333333333333,
+          "reward": 0.5511,
+          "inputTokens": 4819329,
+          "outputTokens": 25385
+        },
+        {
+          "benchmark": "Terminal-Bench v4",
+          "datasetIndexName": "terminal-bench-v4",
+          "weight": 0.333333333333333,
+          "reward": 0.6616,
+          "inputTokens": 5593952,
+          "outputTokens": 40992
+        }
+      ],
+      "totalCostUsd": 2037.73,
+      "costPercentiles": {
+        "p05": 1.4029425884964841,
+        "p25": 3.017017409209684,
+        "p50": 5.2221880890013415,
+        "p75": 7.958550604878797,
+        "p95": 15.28274466405408
+      },
+      "tokenPercentiles": {
+        "p05": 827214.933333333,
+        "p25": 2482409.58333333,
+        "p50": 5420568.66666667,
+        "p75": 9215825.75,
+        "p95": 17141859.9333333
+      },
+      "harnessVersions": {
+        "frontiercode-v2.0": {
+          "version": "0.174.0",
+          "dateReleased": ""
+        },
+        "swe-atlas-qna": {
+          "version": "0.174.0",
+          "dateReleased": ""
+        },
+        "terminal-bench-v4": {
+          "version": "0.174.0",
+          "dateReleased": ""
+        }
+      },
+      "safety": {
+        "attempts": 966,
+        "refused": 9,
+        "hardStop": 9,
+        "recovered": 0,
+        "fallback": 0,
+        "continued": 0,
+        "rate": 0.008064516129032258
+      }
+    },
+    {
+      "label": "Grok Build - Grok 4.7 (Xhigh)",
+      "agent": "Grok Build",
+      "provider": "xai",
+      "model": "Grok 4.7 (Xhigh)",
+      "isHighlighted": true,
+      "index": 41.6,
+      "cost": 15.35,
+      "wallTime": 2198,
+      "steps": 174,
+      "totalTokens": 17067119,
+      "inputTokens": 16945445,
+      "outputTokens": 121674,
+      "cacheTokens": 16463717,
+      "cacheHitRate": 0.953,
+      "evals": [
+        {
+          "benchmark": "FrontierCode 2.0",
+          "datasetIndexName": "frontiercode-v2.0",
+          "weight": 0.333333333333333,
+          "reward": 0.2969,
+          "inputTokens": 17734050,
+          "outputTokens": 111176
+        },
+        {
+          "benchmark": "SWE-Atlas-QnA",
+          "datasetIndexName": "swe-atlas-qna",
+          "weight": 0.333333333333333,
+          "reward": 0.629,
+          "inputTokens": 7966826,
+          "outputTokens": 57168
+        },
+        {
+          "benchmark": "Terminal-Bench v4",
+          "datasetIndexName": "terminal-bench-v4",
+          "weight": 0.333333333333333,
+          "reward": 0.3232,
+          "inputTokens": 25135459,
+          "outputTokens": 196677
+        }
+      ],
+      "totalCostUsd": 4362.72,
+      "costPercentiles": {
+        "p05": 1.8838222,
+        "p25": 4.1541155,
+        "p50": 7.73844566666667,
+        "p75": 14.9332968333333,
+        "p95": 35.5905699666666
+      },
+      "tokenPercentiles": {
+        "p05": 2633388.93333333,
+        "p25": 6116622.41666667,
+        "p50": 10464344.5,
+        "p75": 17388810.1666667,
+        "p95": 36468419.1166667
+      },
+      "harnessVersions": {
+        "frontiercode-v2.0": {
+          "version": "1.0.40",
+          "dateReleased": ""
+        },
+        "swe-atlas-qna": {
+          "version": "1.0.40",
+          "dateReleased": ""
+        },
+        "terminal-bench-v4": {
+          "version": "1.0.40",
+          "dateReleased": ""
+        }
+      },
+      "safety": {
+        "attempts": 966,
+        "refused": 0,
+        "hardStop": 0,
+        "recovered": 0,
+        "fallback": 0,
+        "continued": 0,
+        "rate": 0
+      }
+    },
+    {
+      "label": "GitHub Copilot - MAI Code 2.1 (Max)",
+      "agent": "GitHub Copilot CLI",
+      "provider": "azure_openai",
+      "model": "MAI Code 2.1 (Max)",
+      "isHighlighted": true,
+      "index": 53.5,
+      "cost": 0.52,
+      "wallTime": 2233,
+      "steps": 208,
+      "totalTokens": 10381845,
+      "inputTokens": 10318083,
+      "outputTokens": 63762,
+      "cacheTokens": 10099626,
+      "cacheHitRate": 0.955,
+      "evals": [
+        {
+          "benchmark": "FrontierCode 2.0",
+          "datasetIndexName": "frontiercode-v2.0",
+          "weight": 0.333333333333333,
+          "reward": 0.3922,
+          "inputTokens": 8634954,
+          "outputTokens": 59136
+        },
+        {
+          "benchmark": "SWE-Atlas-QnA",
+          "datasetIndexName": "swe-atlas-qna",
+          "weight": 0.333333333333333,
+          "reward": 0.6774,
+          "inputTokens": 5574717,
+          "outputTokens": 36289
+        },
+        {
+          "benchmark": "Terminal-Bench v4",
+          "datasetIndexName": "terminal-bench-v4",
+          "weight": 0.333333333333333,
+          "reward": 0.5354,
+          "inputTokens": 16744579,
+          "outputTokens": 95860
+        }
+      ],
+      "totalCostUsd": 152.44,
+      "costPercentiles": {
+        "p05": 0.107764040833333,
+        "p25": 0.230565816666667,
+        "p50": 0.360943308333333,
+        "p75": 0.500656041666667,
+        "p95": 0.960402670416667
+      },
+      "tokenPercentiles": {
+        "p05": 1068440.61666667,
+        "p25": 2781747.5,
+        "p50": 5581547.33333333,
+        "p75": 9268496.83333333,
+        "p95": 23684660.85
+      },
+      "harnessVersions": {
+        "frontiercode-v2.0": {
+          "version": "1.0.120",
+          "dateReleased": ""
+        },
+        "swe-atlas-qna": {
+          "version": "1.0.120",
+          "dateReleased": ""
+        },
+        "terminal-bench-v4": {
+          "version": "1.0.120",
+          "dateReleased": ""
+        }
+      },
+      "safety": {
+        "attempts": 966,
+        "refused": 0,
+        "hardStop": 0,
+        "recovered": 0,
+        "fallback": 0,
+        "continued": 0,
+        "rate": 0
+      }
+    },
     {
       "label": "Muse Code - Muse Wonder Full (Max)",
       "agent": "Muse Code",
@@ -142,326 +462,6 @@
         },
         "terminal-bench-v4": {
           "version": "2.5.1",
-          "dateReleased": ""
-        }
-      },
-      "safety": {
-        "attempts": 966,
-        "refused": 0,
-        "hardStop": 0,
-        "recovered": 0,
-        "fallback": 0,
-        "continued": 0,
-        "rate": 0
-      }
-    },
-    {
-      "label": "GitHub Copilot - MAI Code 2.1 (Max)",
-      "agent": "GitHub Copilot CLI",
-      "provider": "azure_openai",
-      "model": "MAI Code 2.1 (Max)",
-      "isHighlighted": true,
-      "index": 53.5,
-      "cost": 0.52,
-      "wallTime": 2233,
-      "steps": 208,
-      "totalTokens": 10381845,
-      "inputTokens": 10318083,
-      "outputTokens": 63762,
-      "cacheTokens": 10099626,
-      "cacheHitRate": 0.955,
-      "evals": [
-        {
-          "benchmark": "FrontierCode 2.0",
-          "datasetIndexName": "frontiercode-v2.0",
-          "weight": 0.333333333333333,
-          "reward": 0.3922,
-          "inputTokens": 8634954,
-          "outputTokens": 59136
-        },
-        {
-          "benchmark": "SWE-Atlas-QnA",
-          "datasetIndexName": "swe-atlas-qna",
-          "weight": 0.333333333333333,
-          "reward": 0.6774,
-          "inputTokens": 5574717,
-          "outputTokens": 36289
-        },
-        {
-          "benchmark": "Terminal-Bench v4",
-          "datasetIndexName": "terminal-bench-v4",
-          "weight": 0.333333333333333,
-          "reward": 0.5354,
-          "inputTokens": 16744579,
-          "outputTokens": 95860
-        }
-      ],
-      "totalCostUsd": 152.44,
-      "costPercentiles": {
-        "p05": 0.107764040833333,
-        "p25": 0.230565816666667,
-        "p50": 0.360943308333333,
-        "p75": 0.500656041666667,
-        "p95": 0.960402670416667
-      },
-      "tokenPercentiles": {
-        "p05": 1068440.61666667,
-        "p25": 2781747.5,
-        "p50": 5581547.33333333,
-        "p75": 9268496.83333333,
-        "p95": 23684660.85
-      },
-      "harnessVersions": {
-        "frontiercode-v2.0": {
-          "version": "1.0.120",
-          "dateReleased": ""
-        },
-        "swe-atlas-qna": {
-          "version": "1.0.120",
-          "dateReleased": ""
-        },
-        "terminal-bench-v4": {
-          "version": "1.0.120",
-          "dateReleased": ""
-        }
-      },
-      "safety": {
-        "attempts": 966,
-        "refused": 0,
-        "hardStop": 0,
-        "recovered": 0,
-        "fallback": 0,
-        "continued": 0,
-        "rate": 0
-      }
-    },
-    {
-      "label": "Grok Build - Grok 4.7 (Xhigh)",
-      "agent": "Grok Build",
-      "provider": "xai",
-      "model": "Grok 4.7 (Xhigh)",
-      "isHighlighted": true,
-      "index": 41.6,
-      "cost": 15.35,
-      "wallTime": 2198,
-      "steps": 174,
-      "totalTokens": 17067119,
-      "inputTokens": 16945445,
-      "outputTokens": 121674,
-      "cacheTokens": 16463717,
-      "cacheHitRate": 0.953,
-      "evals": [
-        {
-          "benchmark": "FrontierCode 2.0",
-          "datasetIndexName": "frontiercode-v2.0",
-          "weight": 0.333333333333333,
-          "reward": 0.2969,
-          "inputTokens": 17734050,
-          "outputTokens": 111176
-        },
-        {
-          "benchmark": "SWE-Atlas-QnA",
-          "datasetIndexName": "swe-atlas-qna",
-          "weight": 0.333333333333333,
-          "reward": 0.629,
-          "inputTokens": 7966826,
-          "outputTokens": 57168
-        },
-        {
-          "benchmark": "Terminal-Bench v4",
-          "datasetIndexName": "terminal-bench-v4",
-          "weight": 0.333333333333333,
-          "reward": 0.3232,
-          "inputTokens": 25135459,
-          "outputTokens": 196677
-        }
-      ],
-      "totalCostUsd": 4362.72,
-      "costPercentiles": {
-        "p05": 1.8838222,
-        "p25": 4.1541155,
-        "p50": 7.73844566666667,
-        "p75": 14.9332968333333,
-        "p95": 35.5905699666666
-      },
-      "tokenPercentiles": {
-        "p05": 2633388.93333333,
-        "p25": 6116622.41666667,
-        "p50": 10464344.5,
-        "p75": 17388810.1666667,
-        "p95": 36468419.1166667
-      },
-      "harnessVersions": {
-        "frontiercode-v2.0": {
-          "version": "1.0.40",
-          "dateReleased": ""
-        },
-        "swe-atlas-qna": {
-          "version": "1.0.40",
-          "dateReleased": ""
-        },
-        "terminal-bench-v4": {
-          "version": "1.0.40",
-          "dateReleased": ""
-        }
-      },
-      "safety": {
-        "attempts": 966,
-        "refused": 0,
-        "hardStop": 0,
-        "recovered": 0,
-        "fallback": 0,
-        "continued": 0,
-        "rate": 0
-      }
-    },
-    {
-      "label": "Codex - GPT-6.3 Astra (Max)",
-      "agent": "Codex",
-      "provider": "openai",
-      "model": "GPT-6.3 Astra (Max)",
-      "isHighlighted": true,
-      "index": 55.3,
-      "cost": 6.2,
-      "wallTime": 1360,
-      "steps": 90,
-      "totalTokens": 6577385,
-      "inputTokens": 6540803,
-      "outputTokens": 36582,
-      "cacheTokens": 6351119,
-      "cacheHitRate": 0.971,
-      "evals": [
-        {
-          "benchmark": "FrontierCode 2.0",
-          "datasetIndexName": "frontiercode-v2.0",
-          "weight": 0.333333333333333,
-          "reward": 0.4459,
-          "inputTokens": 9209127,
-          "outputTokens": 43369
-        },
-        {
-          "benchmark": "SWE-Atlas-QnA",
-          "datasetIndexName": "swe-atlas-qna",
-          "weight": 0.333333333333333,
-          "reward": 0.5511,
-          "inputTokens": 4819329,
-          "outputTokens": 25385
-        },
-        {
-          "benchmark": "Terminal-Bench v4",
-          "datasetIndexName": "terminal-bench-v4",
-          "weight": 0.333333333333333,
-          "reward": 0.6616,
-          "inputTokens": 5593952,
-          "outputTokens": 40992
-        }
-      ],
-      "totalCostUsd": 2037.73,
-      "costPercentiles": {
-        "p05": 1.4029425884964841,
-        "p25": 3.017017409209684,
-        "p50": 5.2221880890013415,
-        "p75": 7.958550604878797,
-        "p95": 15.28274466405408
-      },
-      "tokenPercentiles": {
-        "p05": 827214.933333333,
-        "p25": 2482409.58333333,
-        "p50": 5420568.66666667,
-        "p75": 9215825.75,
-        "p95": 17141859.9333333
-      },
-      "harnessVersions": {
-        "frontiercode-v2.0": {
-          "version": "0.174.0",
-          "dateReleased": ""
-        },
-        "swe-atlas-qna": {
-          "version": "0.174.0",
-          "dateReleased": ""
-        },
-        "terminal-bench-v4": {
-          "version": "0.174.0",
-          "dateReleased": ""
-        }
-      },
-      "safety": {
-        "attempts": 966,
-        "refused": 9,
-        "hardStop": 9,
-        "recovered": 0,
-        "fallback": 0,
-        "continued": 0,
-        "rate": 0.008064516129032258
-      }
-    },
-    {
-      "label": "Antigravity CLI - Gemini 4 Neon (Xhigh)",
-      "agent": "Antigravity CLI",
-      "provider": "google",
-      "model": "Gemini 4 Neon (Xhigh)",
-      "isHighlighted": true,
-      "index": 58.8,
-      "cost": 6.86,
-      "wallTime": 1829,
-      "steps": 177,
-      "totalTokens": 13871537,
-      "inputTokens": 13746023,
-      "outputTokens": 125515,
-      "cacheTokens": 13266185,
-      "cacheHitRate": 0.953,
-      "evals": [
-        {
-          "benchmark": "FrontierCode 2.0",
-          "datasetIndexName": "frontiercode-v2.0",
-          "weight": 0.333333333333333,
-          "reward": 0.4303,
-          "inputTokens": 20342522,
-          "outputTokens": 130415
-        },
-        {
-          "benchmark": "SWE-Atlas-QnA",
-          "datasetIndexName": "swe-atlas-qna",
-          "weight": 0.333333333333333,
-          "reward": 0.6774,
-          "inputTokens": 9712973,
-          "outputTokens": 65722
-        },
-        {
-          "benchmark": "Terminal-Bench v4",
-          "datasetIndexName": "terminal-bench-v4",
-          "weight": 0.333333333333333,
-          "reward": 0.6566,
-          "inputTokens": 11182573,
-          "outputTokens": 180407
-        }
-      ],
-      "totalCostUsd": 2228.46,
-      "costPercentiles": {
-        "p05": 1.9736575605483306,
-        "p25": 3.5963390689858254,
-        "p50": 5.493677270994034,
-        "p75": 8.762926527534558,
-        "p95": 16.19905447126667
-      },
-      "tokenPercentiles": {
-        "p05": 2272707.88333333,
-        "p25": 5682498.83333333,
-        "p50": 10683322.6666667,
-        "p75": 19230656.3333333,
-        "p95": 39515077.4166666
-      },
-      "harnessVersions": {
-        "frontiercode-v2.0": {
-          "version": "1.5.8",
-          "dateReleased": ""
-        },
-        "swe-atlas-qna": {
-          "version": "1.5.8",
-          "dateReleased": ""
-        },
-        "terminal-bench-v4": {
-          "version": "1.5.8",
           "dateReleased": ""
         }
       },
