@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T21:59:34.466Z",
+  "updatedAt": "2026-12-23T02:23:18.807Z",
   "source": "artificialanalysis.ai",
   "total": 151,
   "models": [
@@ -4135,11 +4135,11 @@
       "provider": "Meta",
       "intelligenceIndex": 30.9563487396769,
       "speed": null,
-      "costPerTask": null,
+      "costPerTask": 2.7711890591280612,
       "verbosity": 84592997,
       "latency": null,
-      "promptPrice": null,
-      "completionPrice": null,
+      "promptPrice": 0.3,
+      "completionPrice": 1.2,
       "context": "1.0M",
       "params": "30B",
       "license": "Apache 2.0",
