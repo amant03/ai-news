@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T12:10:48.985Z",
+  "updatedAt": "2026-12-23T17:19:59.417Z",
   "source": "artificialanalysis.ai",
   "total": 151,
   "models": [
@@ -3973,8 +3973,10 @@
       "promptPrice": 1.4,
       "completionPrice": 4.4,
       "context": "1M",
+      "params": "754B",
+      "license": "GLM-5.4 License",
       "released": "2026-12-02",
-      "family": "closed",
+      "family": "open-weights",
       "isReasoning": true,
       "inputModalities": "text, image, video",
       "outputModalities": "text",
