@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T17:52:24.254Z",
+  "updatedAt": "2026-12-28T22:45:39.916Z",
   "source": "artificialanalysis.ai",
   "total": 151,
   "models": [
@@ -2972,10 +2972,10 @@
       "provider": "Reflection",
       "intelligenceIndex": 15.3987763518086,
       "speed": 349.840652727659,
-      "costPerTask": 0.38510427567789,
+      "costPerTask": 0.38340981178838296,
       "verbosity": 44013844,
       "latency": 0.726311615,
-      "promptPrice": 0.35,
+      "promptPrice": 0.33,
       "completionPrice": 1.1,
       "context": "1.0M",
       "params": "501B",
