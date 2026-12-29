@@ -2,63 +2,63 @@
   "sources": {
     "youtube": {
       "ok": true,
-      "count": 29,
-      "lastAttempt": "2026-12-29T18:03:09.044Z",
-      "lastSuccess": "2026-12-29T18:03:09.044Z"
+      "count": 28,
+      "lastAttempt": "2026-12-29T21:22:00.207Z",
+      "lastSuccess": "2026-12-29T21:22:00.207Z"
     },
     "arxiv": {
       "ok": true,
       "count": 64,
-      "lastAttempt": "2026-12-29T18:03:07.527Z",
-      "lastSuccess": "2026-12-29T18:03:07.527Z"
+      "lastAttempt": "2026-12-29T21:22:00.787Z",
+      "lastSuccess": "2026-12-29T21:22:00.787Z"
     },
     "github": {
       "ok": true,
       "count": 20,
-      "lastAttempt": "2026-12-29T18:03:07.701Z",
-      "lastSuccess": "2026-12-29T18:03:07.701Z"
+      "lastAttempt": "2026-12-29T21:22:01.491Z",
+      "lastSuccess": "2026-12-29T21:22:01.491Z"
     },
     "reddit": {
       "ok": false,
       "count": 0,
-      "lastAttempt": "2026-12-29T18:03:07.910Z",
+      "lastAttempt": "2026-12-29T21:22:01.230Z",
       "lastSuccess": "2026-11-27T00:30:19.599Z"
     },
     "rss": {
       "ok": true,
-      "count": 228,
-      "lastAttempt": "2026-12-29T18:03:18.618Z",
-      "lastSuccess": "2026-12-29T18:03:18.618Z"
+      "count": 226,
+      "lastAttempt": "2026-12-29T21:22:01.728Z",
+      "lastSuccess": "2026-12-29T21:22:01.728Z"
     },
     "google-news": {
       "ok": true,
-      "count": 87,
-      "lastAttempt": "2026-12-29T18:03:09.100Z",
-      "lastSuccess": "2026-12-29T18:03:09.100Z"
+      "count": 85,
+      "lastAttempt": "2026-12-29T21:22:02.164Z",
+      "lastSuccess": "2026-12-29T21:22:02.164Z"
     },
     "hackernews": {
       "ok": true,
-      "count": 15,
-      "lastAttempt": "2026-12-29T18:03:30.729Z",
-      "lastSuccess": "2026-12-29T18:03:30.729Z"
+      "count": 16,
+      "lastAttempt": "2026-12-29T21:22:04.046Z",
+      "lastSuccess": "2026-12-29T21:22:04.046Z"
     },
     "web": {
       "ok": true,
       "count": 84,
-      "lastAttempt": "2026-12-29T18:03:07.998Z",
-      "lastSuccess": "2026-12-29T18:03:07.998Z"
+      "lastAttempt": "2026-12-29T21:22:01.140Z",
+      "lastSuccess": "2026-12-29T21:22:01.140Z"
     },
     "twitter": {
       "ok": true,
-      "count": 22,
-      "lastAttempt": "2026-12-29T18:03:22.998Z",
-      "lastSuccess": "2026-12-29T18:03:22.998Z"
+      "count": 21,
+      "lastAttempt": "2026-12-29T21:22:24.057Z",
+      "lastSuccess": "2026-12-29T21:22:24.057Z"
     }
   },
-  "lastRun": "2026-12-29T18:03:40.742Z",
+  "lastRun": "2026-12-29T21:22:34.241Z",
   "environment": "ci",
-  "lastSuccess": "2026-12-29T18:03:39.671Z",
+  "lastSuccess": "2026-12-29T21:22:30.452Z",
   "totalItems": 2500,
-  "insertedLastRun": 167,
-  "nextRun": "2026-12-29T20:00:00.000Z"
+  "insertedLastRun": 134,
+  "nextRun": "2026-12-30T00:00:00.000Z"
 }
