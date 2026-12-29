@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-29T01:56:53.657Z",
+  "updatedAt": "2026-12-29T09:39:16.452Z",
   "source": "artificialanalysis.ai",
-  "total": 151,
+  "total": 152,
   "models": [
     {
       "slug": "claude-opus-5",
@@ -3217,7 +3217,7 @@
       "license": "Tencent Hy License",
       "released": "2026-11-03",
       "family": "open-weights",
-      "isReasoning": true,
+      "isReasoning": false,
       "inputModalities": "text, image",
       "outputModalities": "text",
       "evals": {
@@ -4213,6 +4213,30 @@
       "outputModalities": "text",
       "evals": {
         "omniscience": 68.83333333333333
+      }
+    },
+    {
+      "slug": "ling-3-3-flash",
+      "name": "Ling 3.3 Flash",
+      "shortName": "Ling 3.3 Flash",
+      "provider": "InclusionAI",
+      "intelligenceIndex": 41.1036552121003,
+      "speed": null,
+      "costPerTask": 4.580369046933697,
+      "verbosity": 186240740,
+      "latency": null,
+      "promptPrice": 0.35,
+      "completionPrice": 1.4,
+      "context": "1.0M",
+      "params": "560B",
+      "license": "MIT",
+      "released": "2026-12-25",
+      "family": "open-weights",
+      "isReasoning": true,
+      "inputModalities": "text, image, video",
+      "outputModalities": "text",
+      "evals": {
+        "omniscience": 20.333333333333332
       }
     }
   ]
