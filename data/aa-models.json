@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T12:44:39.324Z",
+  "updatedAt": "2026-12-30T15:13:18.608Z",
   "source": "artificialanalysis.ai",
   "total": 152,
   "models": [
@@ -4065,7 +4065,7 @@
       "provider": "OpenAI",
       "intelligenceIndex": 61.4582919833131,
       "speed": null,
-      "costPerTask": 8.705127900525158,
+      "costPerTask": 9.327262286781416,
       "verbosity": 62133623,
       "latency": null,
       "promptPrice": 8,
