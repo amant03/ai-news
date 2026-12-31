@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-31T18:47:56.089Z",
+  "updatedAt": "2026-12-31T21:59:59.340Z",
   "source": "artificialanalysis.ai",
-  "total": 152,
+  "total": 153,
   "models": [
     {
       "slug": "claude-opus-5",
@@ -1496,7 +1496,7 @@
       "slug": "grok-4-7",
       "name": "Grok 4.7 (Xhigh)",
       "shortName": "Grok 4.7 (xhigh)",
-      "provider": "SpaceXAI",
+      "provider": "SpaceX",
       "intelligenceIndex": 34.3925547933829,
       "speed": 75.5564472289052,
       "costPerTask": 14.481636274606574,
@@ -1507,7 +1507,7 @@
       "context": "500K",
       "released": "2026-09-21",
       "family": "closed",
-      "isReasoning": true,
+      "isReasoning": false,
       "inputModalities": "text, image",
       "outputModalities": "text",
       "evals": {
@@ -4237,6 +4237,28 @@
       "outputModalities": "text",
       "evals": {
         "omniscience": 20.333333333333332
+      }
+    },
+    {
+      "slug": "grok-5",
+      "name": "Grok 5 (Max)",
+      "shortName": "Grok 5 (max)",
+      "provider": "SpaceX",
+      "intelligenceIndex": 59.6375163284732,
+      "speed": null,
+      "costPerTask": 6.96549590062412,
+      "verbosity": 108530272,
+      "latency": null,
+      "promptPrice": 2,
+      "completionPrice": 6,
+      "context": "500K",
+      "released": "2026-12-31",
+      "family": "closed",
+      "isReasoning": true,
+      "inputModalities": "text, image",
+      "outputModalities": "text",
+      "evals": {
+        "omniscience": 45.333333333333336
       }
     }
   ]
